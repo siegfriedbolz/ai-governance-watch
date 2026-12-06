@@ -1,6 +1,6 @@
 ---
 name: "Switzerland — AI regulation and data protection (DSG, EDÖB practice, CETS 225 path)"
-description: "How Switzerland governs AI today: the technology-neutral Federal Act on Data Protection (DSG) applied directly to AI by the EDÖB, the Federal Council's 2025 sectoral decision, and the ratification path for the Council of Europe AI Convention (CETS 225) — with the consultation draft due by end of 2026."
+description: "How Switzerland governs AI today: the technology-neutral Federal Act on Data Protection (DSG) applied directly to AI by the EDÖB, the Federal Council's 2025 sectoral decision, and the ratification path for the Council of Europe AI Convention (CETS 225) — with the consultation on the implementing act planned for spring 2027."
 keywords: "Swiss AI regulation, DSG AI, EDÖB artificial intelligence, Switzerland Council of Europe AI Convention, CETS 225 ratification, Swiss data protection AI, Vernehmlassung KI"
 type: reference
 source_id: ch_ai_data_protection
@@ -8,9 +8,12 @@ source_url: "https://www.bk.admin.ch/de/regulierung"
 about_type: Legislation
 about_identifier: "SR 235.1 (Bundesgesetz ueber den Datenschutz, DSG)"
 about_jurisdiction: "Switzerland"
-last_observed_at: "2026-11-12T00:00:00Z"
-last_observed_commit_or_version: "DSG SR 235.1 consolidated 2025-07-07; EDÖB notice 2023-11-09 updated 2025-05-08; Federal Council decision 2025-02-12; CETS 225 signed 2025-03-27, not in force (2 ratifications as of 2026-11-12 — EU and Bosnia and Herzegovina; Switzerland has not ratified); consultation draft due end of 2026 (BK page unchanged 2026-11-12); EDÖB/BACS Cyber Security Month notice on generative AI at the workplace 2026-10-16"
+last_observed_at: "2026-12-04T00:00:00Z"
+last_observed_commit_or_version: "DSG SR 235.1 consolidated 2025-07-07; EDÖB notice 2023-11-09 updated 2025-05-08; Federal Council decision 2025-02-12; CETS 225 signed 2025-03-27, not in force (2 ratifications as of 2026-11-12 — EU and Bosnia and Herzegovina; Switzerland has not ratified); consultation draft due end of 2026 (BK page unchanged 2026-11-12); EDÖB/BACS Cyber Security Month notice on generative AI at the workplace 2026-10-16; re-observed 2026-12-04: BK page still names the end of 2026 for the consultation draft and the BAKOM implementation plan, no draft named there; Federal Council media release of 2026-10-28 (read in full) and BAKOM page: interim status noted, BAKOM report on sectoral measures and guide for an AI code published, opening of the consultation planned for spring 2027; Fedlex: DSG consolidation unchanged (2025-07-07), DSV consolidation of 2025-12-01, 25 ongoing consultations read by title — none on AI or CETS 225; EDÖB topic page: no notice newer than 2026-10-16; CETS 225 chart status 2026-12-04: 2 ratifications, Switzerland has not ratified; BJ news page not read (its address returns 404 after a site relaunch)"
 provenance_chain:
+  - timestamp: "2026-12-04T00:00:00Z"
+    pr: "manual re-observation and addition (December 2026): opening of the consultation planned for spring 2027 (Federal Council media release, 2026-10-28); BAKOM report and guide added; Federal Chancellery page, BAKOM page, Fedlex, EDÖB topic page and the CETS 225 treaty chart read"
+    change: substantive
   - timestamp: "2026-11-12T00:00:00Z"
     pr: "manual re-observation and correction (November 2026): BK regulation page, EDÖB topic page and the CETS 225 treaty chart re-read; ratification count in the Summary corrected"
     change: editorial
@@ -26,15 +29,16 @@ provenance_chain:
 
 !!! info "Provenance & licence"
     **Source:** [bk.admin.ch — Regulierung von KI](https://www.bk.admin.ch/de/regulierung) · [EDÖB — KI und Datenschutz](https://www.edoeb.admin.ch/de/ki-und-datenschutz) · [Fedlex — DSG SR 235.1](https://www.fedlex.admin.ch/eli/cc/2022/491/de) ·
-    **Last observed:** `2026-11-12` ·
+    **Last observed:** `2026-12-04` ·
     **Version:** DSG in force since 2023-09-01 (consolidated 2025-07-07); Federal Council decision 2025-02-12; CETS 225 signed 2025-03-27, **not in force** ·
     **Status:** planned ·
     **Licence:** Swiss federal legal texts and official publications — reuse with source attribution (`open-attribution`); Council of Europe treaty text © CoE, quoted via the EU Official Journal (facts and quotation)
 
 ## Summary
 
-Switzerland has **no AI act** and, by the Federal Council's own plan, will not
-have a consultation draft before the **end of 2026**. What governs AI today is
+Switzerland has **no AI act**. The Federal Council's 2025 decision asked for a consultation draft by the
+end of 2026; according to its [media release of 28 October 2026](https://www.admin.ch/de/newnsb/s2TQiUUjrA5D), the opening of the
+consultation is planned for **spring 2027**. What governs AI today is
 three layers. First, the **technology-neutral Federal Act on Data Protection**
 (DSG, SR 235.1, in force since 1 September 2023), which the Federal Data
 Protection and Information Commissioner (**EDÖB**) declared **directly
@@ -44,11 +48,12 @@ sectoral approach, cross-sector rules only for central fundamental-rights areas
 such as data protection, ratification of the **Council of Europe Framework
 Convention on AI (CETS 225)**, and a consultation draft to be prepared by the
 Federal Office of Justice (BJ, within the EJPD; with BAKOM and the
-Directorate of International Law) by the end of 2026, plus a parallel plan of
+Directorate of International Law) by the end of 2026 — the opening of the consultation is planned for spring 2027
+(media release of 28 October 2026) —, plus a parallel plan of
 non-binding measures. Third, **supervisory practice** — dated EDÖB notices, pre-investigations
 (X/Grok 2025, Meta 2026) and the annual activity report. Switzerland **signed**
 CETS 225 on 27 March 2025; the Convention is **not yet in force** (two
-ratifications as of 12 November 2026 — the EU on 15 May 2026 and Bosnia and
+ratifications as of 4 December 2026 — the EU on 15 May 2026 and Bosnia and
 Herzegovina on 28 October 2026 — against the five required, at least three of
 them from Council of Europe member states).
 
@@ -60,8 +65,8 @@ them from Council of Europe member states).
     general information, not legal advice.
 
 If you build or run AI for Swiss users or a Swiss client, don't look for a Swiss
-"AI Act" — there isn't one, and the consultation draft is not due before the end
-of 2026. Look at the data
+"AI Act" — there isn't one, and the consultation on a draft is planned for spring
+2027. Look at the data
 protection law instead: the EDÖB reads the DSG as already covering AI. That means
 telling people when they talk to a machine and what your system does with their
 data (Art. 19), letting them contest automated decisions and get a human to look
@@ -76,7 +81,7 @@ the Convention is the direction of travel.
 
 - **DSG** — Bundesgesetz über den Datenschutz (Federal Act on Data Protection), SR 235.1, revised, in force since 2023-09-01; supplemented by the ordinance **DSV** (SR 235.11).
 - **EDÖB** — Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter, the federal data-protection authority; supervises private and federal processing, no fining power against companies (penalties target natural persons).
-- **Vernehmlassung** — the formal consultation procedure that precedes federal legislation; the AI draft is due by the end of 2026.
+- **Vernehmlassung** — the formal consultation procedure that precedes federal legislation; for the AI draft its opening is planned for spring 2027 (Federal Council, 28 October 2026).
 - **CETS 225** — the Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (Vilnius, 2024-09-05); the first binding international AI treaty. Full page: [Council of Europe AI Convention (CETS 225)](reference_coe_ai_convention.md) — the status statement ("not in force") is maintained there.
 - **Sectoral approach** — the Federal Council's choice to adapt existing sector laws rather than enact a horizontal AI statute.
 
@@ -130,7 +135,19 @@ work is on the **soft-law track**: the Digital Switzerland advisory board
 discussed self-regulation concepts from the media and energy industries, and
 the government's own framing is that legislation "usually takes several years",
 so short-term measures should run in parallel. No consultation draft had been
-published at the observation date.
+published at the observation date. On **28 October 2026** the Federal Council took note of the state of
+the work ([media release](https://www.admin.ch/de/newnsb/s2TQiUUjrA5D), read in full): the Federal Office of Justice is preparing the binding
+measures — transparency, data protection, non-discrimination, oversight and risk assessment —, and the
+opening of the consultation is planned for **spring 2027**. On the non-binding track BAKOM presented two
+first results ([BAKOM page](https://www.bakom.admin.ch/de/kuenstliche-intelligenz)): a [report on sectoral measures](https://www.bakom.admin.ch/dam/de/sd-web/ih2vAdRDvcyk/Bericht%20%C3%BCber%20sektorielle%20Massnahmen%20zur%20Regulierung%20von%20k%C3%BCnstlicher%20Intelligenz%20DE.pdf)
+(dated 20 August 2026, based on a survey of all federal offices; 46 pages, read in parts) and a
+[guide for an AI code](https://www.bakom.admin.ch/dam/de/sd-web/PmtwViJrHW7Q/Beilage%2002%20Handreichung%20f%C3%BCr%20einen%20KI-Kodex%20DE%20zu%20BRA%20UVEK.pdf) (Handreichung für einen KI-Kodex, as of October 2026; text modules
+for voluntary commitments by associations and companies — the media release speaks of ten topics in three
+levels of detail; opening pages read). The Federal Council mandated UVEK (BAKOM) to set up an exchange
+on sectoral self-regulation within the administration and to develop the guide further by the end of
+March 2028. The release also reports sector work: the Federal Office of Culture has run an AI dialogue with
+the creative sector since November 2025, the Federal Office of Energy has asked the electricity industry to
+draw up sector guidelines and voluntary commitments, and BAKOM met the media sector in May 2026.
 
 !!! success "From my training — University of Oxford · *Managing Enterprise AI Risks* (2026)"
     Cross-jurisdiction work in my Oxford certification taught me to separate
@@ -154,7 +171,9 @@ published at the observation date.
 | 2026-02-10 | Digital Switzerland advisory board: self-regulation measures (media, energy) | soft-law track under way |
 | 2026-05-15 | EU deposits its approval of CETS 225 (Council Decision (EU) 2026/1080) | first ratification |
 | 2026-10-28 | Bosnia and Herzegovina ratifies CETS 225 — the first Council of Europe member state; Switzerland has signed only | second ratification; still not in force (2 of 5) — see the [CETS 225 page](reference_coe_ai_convention.md) |
-| **by end of 2026** | Consultation draft (EJPD/BJ) on transparency, data protection, non-discrimination, oversight; UVEK plan of non-binding measures | **announced**, not published |
+| 2026-10-28 | Federal Council takes note of the interim status: BAKOM report on sectoral measures and guide for an AI code published; BAKOM mandate until end of March 2028 | non-binding track — **not law** |
+| **by end of 2026** | Consultation draft (EJPD/BJ) on transparency, data protection, non-discrimination, oversight; UVEK plan of non-binding measures (mandate of 2025-02-12) | **announced**, not published |
+| **spring 2027** (planned) | Opening of the consultation on the draft act (EJPD/BJ) on transparency, data protection, non-discrimination, oversight and risk assessment | **announced**, not published |
 | open | Entry into force of CETS 225 — needs 5 ratifications incl. 3 CoE member states (Art. 30(3)) | **not in force** — current status on the [CETS 225 page](reference_coe_ai_convention.md) |
 
 ## Key Sections
@@ -173,7 +192,7 @@ published at the observation date.
 - **[EDÖB pre-investigation X/Grok (2025-03-20)](https://www.edoeb.admin.ch/de/abschluss-vorabklaerung-x-grok "Closure of the EDÖB pre-investigation into X's use of user posts to train Grok: X designated a Swiss representative and documented an opt-out, which the EDÖB found DSG-compliant; no formal investigation.")** — the benchmark for what opt-out and representation the EDÖB accepted for training on user data.
 - **[EDÖB activity report 2025/2026 — focus chapter AI](https://www.edoeb.admin.ch/de/taetigkeitsbericht-des-edob "33rd activity report (published 2026-06-30), 'Schwerpunkt I: Künstliche Intelligenz': supervisory practice April 2025–March 2026 incl. the Meta 'Name Tag' facial-recognition pre-investigation (DPIA and prior consultation expected), smart glasses, federal AI assistants with local prompt processing, and the joint statement of 61 authorities on AI-generated images (2026-02-23).")** — a year of supervisory practice with the EDÖB's concrete expectations (DPIA before facial recognition, local prompt processing in the administration).
 - **[Treaty chart — CETS 225 signatures and ratifications](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225 "Council of Europe Treaty Office chart for CETS 225 — the only authoritative source for who has signed, who has ratified and whether the Convention is in force. Single-page application: read it in a browser and quote the 'status as of' date.")** — the only authoritative status source; always quote its "status as of" date.
-- **[Bundeskanzlei — Regulierung von KI](https://www.bk.admin.ch/de/regulierung "The Federal Chancellery's AI regulation page — where the consultation draft due by the end of 2026 will be announced; links the FAQs 'KI und Recht' and 'KI und Urheberrecht'.")** — where the consultation draft will appear.
+- **[Bundeskanzlei — Regulierung von KI](https://www.bk.admin.ch/de/regulierung "The Federal Chancellery's AI regulation page — which names the end of 2026 for the consultation draft (the Federal Council's media release of 28 October 2026 gives spring 2027 for the opening of the consultation); links the FAQs 'KI und Recht' and 'KI und Urheberrecht'.")** — where the consultation draft will appear.
 - **[EDÖB and BACS — Cyber Security Month campaign on generative AI at the workplace (2026-10-16)](https://www.edoeb.admin.ch/de/ki-und-datenschutz "EDÖB notice of 16 October 2026: within the Cyber Security Month dedicated to AI at the workplace, the EDÖB and the Federal Office for Cybersecurity (BACS) launched a joint awareness campaign on the data-protection challenges of generative AI at work. Listed on the EDÖB's 'KI und Datenschutz' topic page; no new supervisory position, an awareness measure.")** — the EDÖB's latest AI notice: awareness, not a new legal position; useful as the regulator's current framing of workplace GenAI risks.
 
 ## Auditor Checklist
@@ -209,6 +228,7 @@ the source texts before relying on them.
 
 | Date | Severity | What changed |
 | ---- | -------- | ------------ |
+| `2026-12-04` | substantive | **New: the opening of the consultation is planned for spring 2027; BAKOM has published a report and a guide.** Federal Council [media release of 28 October 2026](https://www.admin.ch/de/newnsb/s2TQiUUjrA5D) (read in full): interim status noted; BAKOM published a [report on sectoral measures](https://www.bakom.admin.ch/dam/de/sd-web/ih2vAdRDvcyk/Bericht%20%C3%BCber%20sektorielle%20Massnahmen%20zur%20Regulierung%20von%20k%C3%BCnstlicher%20Intelligenz%20DE.pdf) and a [guide for an AI code](https://www.bakom.admin.ch/dam/de/sd-web/PmtwViJrHW7Q/Beilage%2002%20Handreichung%20f%C3%BCr%20einen%20KI-Kodex%20DE%20zu%20BRA%20UVEK.pdf) (read in parts); the Federal Office of Justice prepares the binding measures; BAKOM mandated until the end of March 2028. The 2025 decision had asked for the consultation draft by the end of 2026; the release gives no date for the draft itself. Re-observed in the browser. Federal Chancellery page (`landing_page`): unchanged in substance — the Federal Office of Justice is to prepare a consultation draft on AI regulation by the end of 2026, BAKOM an implementation plan for legally non-binding measures by the end of 2026; no draft and no opening date is named. EDÖB topic page (`news_feed`): six linked notices, the newest dated 2026-10-16 — no new entry. CETS 225 treaty chart: status as of 04/12/2026, two ratifications (EU, Bosnia and Herzegovina); the Switzerland row shows its signature only — see the [Convention page](reference_coe_ai_convention.md). Fedlex (`legal_search`): latest DSG consolidation 2025-07-07, latest DSV consolidation 2025-12-01; list of ongoing consultations (25 entries, read by title): none on AI regulation or CETS 225. **Not read:** the news page of the Federal Office of Justice (its previous address returns 404 after a site relaunch). |
 | `2026-11-12` | editorial | **Two corrections, no change in the law.** The Summary still counted one ratification of CETS 225; the [treaty chart](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225) (status as of 12/11/2026, read in the browser) shows **two** — the EU (2026-05-15) and Bosnia and Herzegovina (2026-10-28) — and 19 signatures not followed by ratification, Switzerland among them; not in force. The plain-language section said the first draft was "a year away"; the [Bundeskanzlei page](https://www.bk.admin.ch/de/regulierung) still names the **end of 2026** for the consultation draft and for BAKOM's plan of non-binding measures. Re-read: the [EDÖB topic page](https://www.edoeb.admin.ch/de/ki-und-datenschutz) — newest AI notice still the Cyber Security Month campaign of 2026-10-16. The link to the Federal Council decision of 2025-02-12 now points to its current address. Not re-read: the Fedlex DSG consolidation, the EDÖB activity report. |
 | `2026-10-30` | editorial | Re-observed in the browser (all three `admin.ch` sources refuse automated clients): the **Bundeskanzlei regulation page** is unchanged — consultation draft on AI regulation still due from the BJ by the **end of 2026**, implementation plan for non-binding measures by BAKOM on the same horizon, FAQs 'KI und Recht' / 'KI und Urheberrecht' dated 2026-05-18; the **EDÖB topic page** gained one notice, the EDÖB/BACS **Cyber Security Month campaign** on generative AI at the workplace (2026-10-16); **Fedlex DSG** still consolidated as of 2025-07-07. Treaty status moved on the [CETS 225 page](reference_coe_ai_convention.md): a second ratification (Bosnia and Herzegovina, 2026-10-28), Switzerland still signature-only, Convention not in force. |
 | `2026-09-05` | baseline | Initial baseline: DSG applied to AI (EDÖB 2023/2025), Federal Council decision 2025-02-12, CETS 225 signed 2025-03-27 and not in force (1 ratification, EU 2026-05-15), soft-law track (2026-02-10), consultation draft due end of 2026 (prepared by the Federal Office of Justice, BJ, within the EJPD), EDÖB activity report 2025/26 captured. The Convention's content and treaty status are maintained on the dedicated [Council of Europe AI Convention page](reference_coe_ai_convention.md); this page links there instead of restating the ratification count. |
@@ -218,4 +238,5 @@ the source texts before relying on them.
 - **Primary (web):** [Fedlex — DSG SR 235.1](https://www.fedlex.admin.ch/eli/cc/2022/491/de) · [Fedlex — DSV SR 235.11](https://www.fedlex.admin.ch/eli/cc/2022/568/de) · [EDÖB — KI und Datenschutz](https://www.edoeb.admin.ch/de/ki-und-datenschutz) · [EDÖB — DSG directly applicable to AI (2023-11-09)](https://www.edoeb.admin.ch/de/09112023-geltendes-dsg-ist-auf-ki-anwendbar) · [EDÖB — update (2025-05-08)](https://www.edoeb.admin.ch/de/update-geltendes-datenschutzgesetz-ist-auf-ki-direkt-anwendbar) · [EDÖB — X/Grok (2025-03-20)](https://www.edoeb.admin.ch/de/abschluss-vorabklaerung-x-grok) · [EDÖB — Datenschutztag 2026](https://www.edoeb.admin.ch/de/datenschutztag-2026) · [EDÖB — activity reports](https://www.edoeb.admin.ch/de/taetigkeitsbericht-des-edob) · [Federal Council — decision (2025-02-12)](https://www.admin.ch/de/nsb?id=104110) · [Federal Council — signature (2025-03-26)](https://www.admin.ch/de/nsb?id=104646) · [Federal Council — advisory board (2026-02-10)](https://www.admin.ch/de/newnsb/5oOec_8ZQEV1X-55waGOg) · [Bundeskanzlei — Regulierung](https://www.bk.admin.ch/de/regulierung) · [BAKOM — Künstliche Intelligenz](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) · [CoE — treaty chart CETS 225](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225) · [EUR-Lex — Convention text, OJ L 2026/1081](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601081) · [EUR-Lex — Council Decision (EU) 2026/1080](https://eur-lex.europa.eu/eli/dec/2026/1080/oj/eng) — all retrieved 2026-09-05.
 - **Update 2026-10-30:** [Bundeskanzlei — Regulierung](https://www.bk.admin.ch/de/regulierung) · [EDÖB — KI und Datenschutz (topic page with the 2026-10-16 notice)](https://www.edoeb.admin.ch/de/ki-und-datenschutz) · [Fedlex — DSG SR 235.1 (Stand 2025-07-07)](https://www.fedlex.admin.ch/eli/cc/2022/491/de) · [CoE treaty chart, status as of 2026-10-30](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225) — all read in the browser, 2026-10-30.
 - **Update 2026-11-12:** [Bundeskanzlei — Regulierung von KI (re-read)](https://www.bk.admin.ch/de/regulierung) · [EDÖB — KI und Datenschutz (re-read)](https://www.edoeb.admin.ch/de/ki-und-datenschutz) · [CoE Treaty Office — chart for CETS 225, status as of 2026-11-12 (read in the browser)](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225) — retrieved 2026-11-12.
+- **Update 2026-12-04:** [Bundeskanzlei — Regulierung von KI](https://www.bk.admin.ch/de/regulierung) · [EDÖB — KI und Datenschutz](https://www.edoeb.admin.ch/de/ki-und-datenschutz) · [CoE Treaty Office — chart for CETS 225, status as of 2026-12-04](https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225) (all read in the browser) · [Federal Council — media release of 28 October 2026](https://www.admin.ch/de/newnsb/s2TQiUUjrA5D) · [BAKOM — Künstliche Intelligenz](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) · [BAKOM — Bericht über sektorielle Massnahmen zur Regulierung von künstlicher Intelligenz (PDF)](https://www.bakom.admin.ch/dam/de/sd-web/ih2vAdRDvcyk/Bericht%20%C3%BCber%20sektorielle%20Massnahmen%20zur%20Regulierung%20von%20k%C3%BCnstlicher%20Intelligenz%20DE.pdf) · [BAKOM — Handreichung für einen KI-Kodex (PDF)](https://www.bakom.admin.ch/dam/de/sd-web/PmtwViJrHW7Q/Beilage%2002%20Handreichung%20f%C3%BCr%20einen%20KI-Kodex%20DE%20zu%20BRA%20UVEK.pdf) · [Fedlex — ongoing consultations](https://www.fedlex.admin.ch/de/consultation-procedures/ongoing) · Fedlex SPARQL endpoint (consolidations of SR 235.1 and SR 235.11) — retrieved 2026-12-04.
 - **Note:** `admin.ch` pages refuse automated clients (HTTP 403) and the CoE treaty chart is a single-page application — both are read in a browser; the watch stores dated text snapshots. Secondary commentary (law-firm alerts, practitioner blogs) is deliberately not cited here.

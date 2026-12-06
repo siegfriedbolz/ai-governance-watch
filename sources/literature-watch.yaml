@@ -63,6 +63,11 @@ sources:
         kind: news_feed
         note: "NIST news list for the super-intelligence (formerly AI) topic — new publications, comment calls and initiative announcements (CAISI, zero drafts, profiles) appear here first; compare new items against the page's Recent Changes."
         watch_hint: "The list is paginated and dated; only items newer than last_observed_at count. A revised AI RMF is announced here as a news item before any URL changes. Target switched on 2026-11-12: the former target https://www.nist.gov/artificial-intelligence redirects since 2026-09-30 to the hub https://www.nist.gov/super-intelligence (Executive Order 14434 renamed NIST's AI pages to 'super intelligence'; CAISI is now CAISSI at /caissi), which carries no dated list — this topic list is the dated one. Hand-check the hub for new sub-pages the list does not announce."
+      - url: "https://csrc.nist.gov/news"
+        adapter: html_extraction
+        kind: news_feed
+        note: "NIST Computer Security Resource Center news list — public drafts and final publications of NIST's cybersecurity divisions, including AI-related ones (adversarial machine learning taxonomy, incident management, Cyber AI Profile, overlays) that the super-intelligence topic list does not carry; compare new items against the page's Recent Changes."
+        watch_hint: "The list is dated and paginated (25 items a page) and mixes all CSRC topics; read every entry's summary back to last_observed_at, not only titles that name AI. A publication can appear here and not on the NIST topic list (e.g. the draft NIST SP 2400-102e2026 of 2026-11-09). NIST AI documents also appear in the SP 2400 series, so a successor to an 'AI 100-x' document can carry a new series number and a new URL. Read the list for two subjects, AI and cryptography — post-quantum algorithms (FIPS 203 to 205 and what follows them, additional signatures, HQC), TLS, key management, crypto agility; the cryptography items belong on the NIST ITL landscape page and are listed without the word quantum in many titles."
 
   - id: eu_ai_act
     domain: "EU AI Act"
@@ -225,12 +230,42 @@ sources:
       - url: "https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach"
         adapter: html_extraction
         kind: landing_page
-        watch_hint: "The White Paper page is historical; a move to statute (Regulating for Growth Bill) or a new sandbox appears as a separate gov.uk publication or news item. Hand-check the DSIT organisation page and bills.parliament.uk when this page is silent."
+        watch_hint: "The White Paper page is historical; a move to statute (Regulating for Growth Bill) or a new sandbox appears as a separate gov.uk publication or news item. The DSIT list, the regulators' own lists and the bills register are targets of their own below."
         note: "White Paper landing + government responses; watch for a move from principles to statute."
       - url: "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
         adapter: html_extraction
         kind: news_feed
         note: "DSIT organisation page — latest news, speeches and publications; AI Growth Lab openings, consultation launches and bill introductions surface here; compare new AI items against the page's Recent Changes."
+      - url: "https://bills-api.parliament.uk/api/v1/Bills?SearchTerm=artificial%20intelligence&SortOrder=DateUpdatedDescending"
+        adapter: html_extraction
+        kind: legal_search
+        note: "UK Parliament bills register through its public API (JSON): stage, sitting dates, bill type and publications per bill. The human-readable register is bills.parliament.uk."
+        watch_hint: "The search matches bill titles, and a bill on AI need not carry the words in its title (bots: Automated Online Software; profiling: Personal Data (Digital Twins)). Query several terms — AI, algorithm, automated, digital, data protection, online safety, cyber, technology — and any government bill by its name, and read the long title of every hit. A private member's bill often has no published text until shortly before its second reading; the second-reading date is a listing, not a guarantee of debate. bills.parliament.uk and publications.parliament.uk answer automated clients with HTTP 403."
+      - url: "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/"
+        adapter: html_extraction
+        kind: news_feed
+        note: "ICO news, blogs, speeches and statements — AI supervision results, statements on product launches, calls for evidence. Read item by item against last_observed_at; the legal entity is the Information Commission since 2026-09-30."
+        watch_hint: "The list is rendered in the browser (25 items a page, a Next button); a plain HTTP request returns the page without its entries, while the item pages themselves are served as HTML. Statements often have an empty summary line — open them. Watch for the guidance on agentic AI (announced for spring 2027), the final guidance on automated decision-making and the statutory code of practice on AI and automated decision-making."
+      - url: "https://ico.org.uk/about-the-ico/ico-and-stakeholder-consultations/"
+        adapter: html_extraction
+        kind: news_feed
+        note: "ICO and stakeholder consultations — draft guidance and calls for evidence with their opening and closing dates."
+        watch_hint: "Rendered in the browser like the news list. The status label can trail the dates (an entry can read Open after its closing date); go by the dates. A closed consultation does not mean final guidance exists — check the guidance page itself for its latest-update line."
+      - url: "https://www.gov.uk/search/all?organisations%5B%5D=competition-and-markets-authority&order=updated-newest"
+        adapter: html_extraction
+        kind: news_feed
+        note: "CMA publications on gov.uk, newest update first; machine-readable through the gov.uk search API (filter_organisations=competition-and-markets-authority). Digital markets measures have their own pages under /find-digital-markets-measures."
+        watch_hint: "Ordered by last update: an older page reappears when it changes, and a page never updated keeps its first date. Around fifty items a month, most of them merger and consumer cases, so the AI items sit in the descriptions rather than the titles (conduct requirements on search name generative AI only in the text). The Google search conduct requirements carry compliance dates of 3 and 17 December 2026 — after them, look for CMA statements on compliance or enforcement — and watch the decision on Microsoft's strategic market status (statutory deadline 13 February 2027)."
+      - url: "https://www.ncsc.gov.uk/section/advice-guidance/all-topics/artificial-intelligence"
+        adapter: html_extraction
+        kind: news_feed
+        note: "NCSC topic list on artificial intelligence — guidance, blog posts, news, reports. RSS feeds for news, blog posts, guidance and reports exist under /api/1/services/v1/ (for example news-rss-feed.xml), twenty items each."
+        watch_hint: "Single-page application: the topic list is read in a browser; the item pages are served as HTML. Not every AI item carries the topic tag (a statement on incidents from frontier AI evaluations appeared in the news feed only), so read the news feed as well. The blog of 2026-08-20 on agentic AI is interim advice; formal guidance is announced and will supersede it — it may appear under a new address."
+      - url: "https://www.ofcom.org.uk/about-ofcom/annual-reports-and-plans/ofcoms-strategic-approach-to-ai"
+        adapter: html_extraction
+        kind: landing_page
+        note: "Ofcom's page on its strategic approach to AI (annual publication) — the entry point for Ofcom's AI work across telecoms, broadcasting and online safety."
+        watch_hint: "ofcom.org.uk answers automated clients, including an automated browser session, with a bot challenge (HTTP 403): report unreadable, never unchanged, and read the documents from a copy a person downloaded. Ofcom's AI papers are published under their sector (for example a discussion paper on AI in telecoms markets), not on this page; its news list has no target because its address could not be confirmed."
 
   - id: dora
     domain: "Operational resilience"
@@ -263,6 +298,21 @@ sources:
         adapter: html_extraction
         kind: landing_page
         note: "EIOPA DORA hub — RTS/ITS status, oversight framework, register-of-information templates."
+      - url: "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography"
+        adapter: html_extraction
+        kind: landing_page
+        note: "European Commission policy page on post-quantum cryptography — the Coordinated Implementation Roadmap of the NIS Cooperation Group, its deliverables, the Quantum Act and links to national roadmaps."
+        watch_hint: "Compare the page's last-update line with the last observation. The roadmap is published as deliverables under their own library addresses (a second deliverable is announced), so a new part appears as a new document, not as a change to the first. Dates to watch: initial national transition roadmaps by 31 December 2026, high-risk use cases by the end of 2030, medium-risk by the end of 2035. digital-strategy.ec.europa.eu answers rapid requests with HTTP 429."
+      - url: "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml"
+        adapter: html_extraction
+        kind: news_feed
+        note: "UK NCSC news feed (RSS, twenty items) — statements and advisories on post-quantum cryptography and cryptographic agility, a comparator from outside the EU for Art. 6(4) of the RTS on ICT risk management."
+        watch_hint: "Blog posts and guidance have feeds of their own (blog-post-rss-feed.xml, guidance-rss-feed.xml) and carry the technical content — TLS and IPsec guidance, migration timelines; read all three. Each feed holds twenty items, so a pass that comes late misses the older ones."
+      - url: "https://www.gov.uk/government/collections/g7-cyber-expert-group"
+        adapter: html_extraction
+        kind: news_feed
+        note: "G7 Cyber Expert Group collection on gov.uk (HM Treasury) — the group's statements for the financial sector by year, among them the roadmap statement of January 2026 on the transition to post-quantum cryptography."
+        watch_hint: "The collection page lists documents by year and carries its own 'Last updated' line with a change note per addition; the gov.uk content API (/api/content/government/collections/g7-cyber-expert-group) returns public_updated_at and the change history. The statements are also published by the other G7 finance ministries and central banks, sometimes on a different day. The group says it may revisit its timelines — a revised roadmap would appear as a new document, not as a change to the PDF of January 2026."
 
   - id: gdpr
     domain: "Data protection"
@@ -284,7 +334,12 @@ sources:
         adapter: eurlex_celex
         kind: legal_search
         note: "EUR-Lex 'all documents' view of the GDPR: amending acts, corrigenda and proposals to amend, each under its own number. Resolve through the Publications Office Cellar SPARQL endpoint (predicates amends / corrects / completes / proposes_to_amend against CELEX 32016R0679)."
-        watch_hint: "A register target lists new acts, never 'unchanged'. Not covered by any target: CJEU judgments on Arts. 15 and 22 (curia.europa.eu is not on the allowlist) and the Council's position (consilium.europa.eu answers bots with 403) — check both by hand at every pass."
+        watch_hint: "A register target lists new acts, never 'unchanged'. Not covered by any target: the Council's position (consilium.europa.eu answers bots with 403) — check by hand at every pass. CJEU case-law has its own target (InfoCuria)."
+      - url: "https://infocuria.curia.europa.eu/tabs/jurisprudence?lang=EN&searchTerm=2016%2F679&sort=ALL_DATES-DESC&matiere=PRIN.PDON"
+        adapter: html_extraction
+        kind: legal_search
+        note: "CJEU case-law — InfoCuria list of opinions and decisions that mention Regulation 2016/679, restricted to the Court's subject matter 'Protection of personal data' and sorted by date: judgments, Advocate General's opinions and orders of the Court of Justice and the General Court. Read item by item against last_observed_at; relevant to the page are the entries on Arts. 15 and 22, legal bases, special categories and automated processing."
+        watch_hint: "Single-page application: the list appears a few seconds after the page loads and is read in a browser, not by an HTTP client. An Advocate General's opinion is not a judgment — the judgment in the same case appears later as its own entry under the same case number; watch for the judgment in C-568/25 (Universal Versand, Art. 22; opinion of 2026-10-15). An opinion may be available in some languages only. The subject-matter filter is the Court's classification: the same search without it returns several times as many entries, among them cases that cite the GDPR under another subject matter such as consumer protection or competition. The text of an order of the General Court is not always retrievable. The EUR-Lex list of case-law mentioning the GDPR can trail this list by weeks."
       - url: "https://www.edpb.europa.eu/documents_en"
         adapter: html_extraction
         kind: news_feed
@@ -341,6 +396,12 @@ sources:
         adapter: html_extraction
         kind: news_feed
         note: "ENISA news — Single Reporting Platform capability stages, CRA guidance, vulnerability-database links; compare new CRA items against the page's Recent Changes."
+        watch_hint: "The page opens with a block of featured items that is not in date order; the chronological list starts below it, so the newest item is not the first one on the page (e.g. a release of 2026-12-03 listed below a featured item of 2026-11-10). Take dates from the list entries (their datetime attributes), and open items on vulnerability services even when the title does not name the CRA."
+      - url: "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en"
+        adapter: html_extraction
+        kind: landing_page
+        note: "ENISA's EU cybersecurity certification site — EUCC Guidelines on Cryptography: the ECCG's Agreed Cryptographic Mechanisms (applicable version, drafts for public review, list of deprecated mechanisms) and ENISA's reports on hybridisation with post-quantum cryptography."
+        watch_hint: "The page keeps one address across versions: its publication date and its file list change in place, and a superseded version moves to the archive section (version 3 became the applicable one with the page date 2026-12-03). The document says it is revised every two years, and a draft for public review can appear on the same page months before. Compare the page date and the name of the applicable file with the last observation; where a change log is published with a new version, read it."
 
   - id: ch_ai_data_protection
     domain: "Swiss jurisdiction"
@@ -357,8 +418,18 @@ sources:
         adapter: html_extraction
         kind: landing_page
         check_interval_days: 30
-        watch_hint: "admin.ch refuses automated clients (HTTP 403); the consultation draft due end of 2026 will be published under a new fedlex.admin.ch consultation URL. Hand-check in the browser pane: this page, the EJPD/BJ news and the Fedlex consultations list."
-        note: "Federal Chancellery AI-regulation page — where the consultation draft (due end of 2026) will be announced. admin.ch refuses automated clients (HTTP 403): needs a browser-based fetch or a manual check; raise cadence to weekly once the consultation opens."
+        watch_hint: "admin.ch refuses automated clients (HTTP 403); the consultation draft (first due end of 2026, opening of the consultation planned for spring 2027) will be published under a new fedlex.admin.ch consultation URL. Hand-check in the browser pane: this page, the EJPD/BJ news and the Fedlex consultations list."
+        note: "Federal Chancellery AI-regulation page — where the consultation draft (first due end of 2026; consultation planned for spring 2027) will be announced. admin.ch refuses automated clients (HTTP 403): needs a browser-based fetch or a manual check; raise cadence to weekly once the consultation opens."
+      - url: "https://www.bakom.admin.ch/de/kuenstliche-intelligenz"
+        adapter: html_extraction
+        kind: news_feed
+        note: "BAKOM AI page — links the Federal Council's media releases on AI regulation and carries BAKOM's own documents on the non-binding track (report on sectoral measures, guide for an AI code); compare its 'Veröffentlicht am' date and its document list against the page's Recent Changes."
+        watch_hint: "Federal Council decisions on AI regulation are published as media releases (admin.ch/de/newnsb/...) and linked from this page; the Federal Chancellery page does not carry what a later media release adds (e.g. the opening of the consultation planned for spring 2027, in the release of 2026-10-28). Read the linked media release itself, not only this page; admin.ch media releases return 403 to automated clients — browser pane."
+      - url: "https://www.fedlex.admin.ch/de/consultation-procedures/ongoing"
+        adapter: html_extraction
+        kind: legal_search
+        note: "Fedlex list of ongoing consultations — where the consultation on the act implementing CETS 225 will be opened; read every entry by its title, the list is not sorted by topic."
+        watch_hint: "Single-page application: the list loads in the browser only. A consultation is listed under the title of the draft act, which need not contain 'KI' or 'künstliche Intelligenz'; read all entries and the responsible department (EJPD for this draft)."
       - url: "https://www.edoeb.admin.ch/de/ki-und-datenschutz"
         adapter: html_extraction
         kind: news_feed

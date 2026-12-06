@@ -16,6 +16,146 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-04 — EU AI Act: two new prohibitions apply; post-quantum cryptography on the DORA, NIST, CRA and GDPR pages; CRA guidance in the Official Journal and first CRA standards; Switzerland: consultation planned for spring 2027; UK regulators on consumer AI agents
+
+**`substantive`** for the EU AI Act, CRA, DORA, NIST AI RMF, UK, Switzerland and GDPR pages ·
+**`editorial`** for the other six (all thirteen re-observed 2026-12-04; documents read later are
+dated on the pages)
+
+- **[EU AI Act](reference_eu_ai_act.md)** — re-observed. **Two prohibitions are in application
+  since 2 December 2026:** Art. 5(1)(ba) and (bb), added by the Digital Omnibus — AI systems
+  that generate or manipulate non-consensual intimate or sexually explicit material of
+  identifiable persons, and AI systems that generate or manipulate child sexual abuse material
+  (Art. 113, third paragraph, point (a)); a draft addendum to the Commission's guidelines on
+  prohibited practices is in consultation until 8 January 2027. The date by which generative
+  systems already on the market before 2 August 2026 had to meet the marking duty of Art. 50(2)
+  — 2 December 2026, Art. 111(4) — has passed. New in draft: the AI Office's template for the
+  fundamental rights impact assessment under Art. 27(5), feedback until 15 January 2027. Both
+  drafts were read; the page states the extent and what they say. Governance: AI Board tenth
+  meeting (new Rules of Procedure), Advisory Forum second meeting, Scientific Panel second
+  regular meeting — the panel contributed questions to the AI Office's requests for information
+  to OpenAI and Anthropic on loss-of-control incidents; no result published. Register pass:
+  nothing newer than Implementing Regulation (EU) 2026/2487 and Communication C/2026/6005; no
+  harmonised-standard decision for the Act after (EU) 2026/2274 in the register; high-risk
+  guidelines still a draft.
+- **[EU Cyber Resilience Act](reference_eu_cra.md)** — re-observed. The Commission's guidance is
+  now in the Official Journal as **Communication C/2026/6013** (17 November 2026). The text
+  released on 27 July 2026 was a draft whose content the Commission had approved (C(2026) 5252
+  final); under that communication the guidance applies only from its formal adoption. The July
+  text could not be obtained, so the two texts were not compared. CEN and CENELEC have published
+  **EN 40000-1-1** (vocabulary) and **EN 40000-1-2** (principles, product risk management,
+  lifecycle), among the first standards under the CRA standardisation request — no citation of
+  their references in the Official Journal was found, so the page states no presumption of
+  conformity. ENISA became a Top-Level Root in the CVE Program (3 December 2026). Register pass:
+  no other new entry. New anchor on cryptography: Annex I requires encryption by state of the
+  art mechanisms, and Example 48 of the guidance says that a change of algorithm foreseen in the
+  risk assessment should not be considered a substantial modification; neither text names
+  post-quantum cryptography. The EU roadmap of June 2025 says cryptographic agility would need
+  to be implemented according to the CRA from December 2027. Also on the page: the ECCG's
+  **Agreed Cryptographic Mechanisms, version 3.0** (December 2026), the EU certification list —
+  ML-KEM, ML-DSA and hash-based signatures are recommended, the lattice-based ones in hybrid
+  form; a certification document, not a CRA requirement.
+- **[DORA](reference_dora.md)** — added: **Delegated Regulation (EU) 2024/1774, Art. 6(4)** —
+  the policy on encryption and cryptographic controls must provide for updating or changing
+  cryptographic technology, where necessary, on the basis of developments in cryptanalysis; Art.
+  7(4) requires a register of certificates. Set beside it: the joint statement of ONCD, NSA and
+  CISA of 2 December 2026 on discoveries by AI companies that affect some cryptography in use,
+  the UK NCSC statements of 1 and 2 December, and the EBA's Innovation Trends Factsheet 2026 (3
+  December: banks need to start preparing now for post-quantum cryptography; the factsheet names
+  the end of 2030 for high-risk and the end of 2035 for medium-risk use cases); reading them
+  onto Art. 6(4) is the page's own mapping. The page also carries the EU Coordinated
+  Implementation Roadmap for the transition to post-quantum cryptography (11 June 2025), which
+  names DORA and recommends initial national roadmaps by the end of 2026 and the transition of
+  high-risk use cases by the end of 2030, with its FAQ of 15 April 2026 (the deadlines apply to
+  deployment; the work stream will not publish sector-specific guidance); the G7 Cyber Expert
+  Group's roadmap statement for the financial sector (January 2026; not prescriptive; the most
+  critical systems for example in 2030–32); and the UK NCSC's migration timelines (2028, 2031,
+  2035) with its blog on cryptographic agility of 3 December 2026. Pending: the Quantum Act
+  proposal COM(2026) 965 (25 November 2026), Arts. 24–26 on the post-quantum transition, and the
+  proposal to amend the NIS 2 Directive, COM(2026) 13 (20 January 2026), under which national
+  cybersecurity strategies would have to include policies for the transition to post-quantum
+  cryptography — proposals that do not amend DORA. Register pass: no new entry; ESMA announced a
+  common supervisory action on AI in investment services (MiFID II).
+- **[NIST AI RMF](reference_nist_ai_rmf.md)** — re-observed. Two initial public drafts in the SP
+  2400 series: **SP 2400-102e2026**, the adversarial machine learning taxonomy, now with a
+  taxonomy for agentic systems (9 November 2026, comments until 18 December) — the page of NIST
+  AI 100-2e2025 is unchanged; in our reading it remains the edition to cite — and **SP
+  2400-801**, practices for evaluating uplift (24 November 2026, comments until 22 February
+  2027); also **IR 8621**, the report on the incident-management workshop. The AI RMF 1.0 is
+  still being revised; no agentic profile.
+- **[NIST ITL Standards Landscape](reference_nist_itl_landscape.md)** — added the post-quantum
+  strand: **NIST IR 8547**, Transition to Post-Quantum Cryptography Standards, final since 27
+  October 2026, with FIPS 203, 204 and 205 (unchanged since August 2024), and the US texts
+  around it: the joint statement of 2 December 2026, the NSA advisory of December 2026 with six
+  immediate actions, Executive Order 14412 and OMB Memorandum M-26-15 (for the prioritised
+  federal systems, key establishment by the end of 2030 and digital signatures by the end of
+  2031). Also on the page: NIST CSWP 39 on crypto agility (final, 19 December 2025) and NIST's
+  notices that it will revise its TLS guidelines SP 800-52 Rev. 2 (19 November 2026; the
+  revision is expected to add support for post-quantum algorithms) and SP 800-56C Rev. 2 on key
+  derivation in key establishment (6 January 2026). Also the joint statement of Anthropic and
+  OpenAI of 5 December 2026: the weaknesses their researchers found do not affect NIST's
+  post-quantum standards, and both companies bring the migration of their own systems forward to
+  the first half of 2027. Programme and standards pages unchanged.
+- **[UK](reference_uk_ai_white_paper.md)** — re-observed. The Cyber Security and Resilience Bill
+  is with the Lords for consideration of Commons amendments (sitting listed for 7 December
+  2026); the 2nd reading of the private member's Artificial Intelligence (Consent and Misuse)
+  Bill moved to 29 January 2027; still no Regulating for Growth Bill. New from the regulators:
+  an ICO blog of 24 November 2026 with its expectations for consumer-facing agentic AI (guidance
+  due in spring 2027), ICO statements on two product launches, a CMA form for consumer reports
+  on personal AI agents, the ICO's call for evidence on agentic AI (8 October 2026, six themes),
+  Ofcom's discussion paper on AI in telecoms markets (25 September 2026) and a DRCF joint letter
+  of 16 November 2026 in which the ICO, Ofcom, the CMA and the FCA set out what they expect of
+  firms before personal AI agents launch in the UK. Further additions: the automated
+  decision-making provisions of Arts. 22A–22D UK GDPR (in force since 5 February 2026) with the
+  ICO's draft guidance; the NCSC's interim advice on managing the cyber risk of agentic AI (20
+  August 2026); the ICO's report on foundation model developers (8 October 2026); the CMA's two
+  conduct requirements on Google search that cover generative AI (3 and 17 June 2026; compliance
+  dates 3 and 17 December 2026); and two private members' bills — on bots, including AI agents,
+  that access websites, and on software that models a person from personal data. Corrected: the
+  DRCF joint statement of 30 October 2026 says that existing law applies to personal agents and
+  that the regulators are working with Government on potential gaps in compliance — not that no
+  new law is needed; the same wording was tightened on the CSA page.
+- **[Switzerland](reference_ch_ai_data_protection.md)** — new: according to the Federal
+  Council's [media release](https://www.admin.ch/de/newnsb/s2TQiUUjrA5D) of 28 October 2026, the
+  opening of the consultation on the act implementing the Council of Europe AI Convention is
+  **planned for spring 2027**; the 2025 decision had asked for the consultation draft by the end
+  of 2026. BAKOM published a report on sectoral measures and a guide for an AI code for
+  voluntary commitments, and is mandated until the end of March 2028 to develop the non-binding
+  track; the Federal Office of Justice prepares the binding measures. Fedlex lists no
+  consultation on AI among the 25 ongoing ones; no new EDÖB notice.
+- **[CSA Agentic Profile](reference_csa_agentic_profile.md)** — profile still draft v1; two new
+  CSA publications (agentic offensive frameworks; standards and benchmarks for AI maturity);
+  OWASP GenAI Data Security Best Practices v2, Parts 2 and 3. **[Berkeley
+  CLTC](reference_berkeley_cltc.md)** — new white paper on a tabletop exercise on AI-enabled
+  cybercrime (19 November 2026).
+- **[ISO/IEC 42001](reference_iso_42001.md)** and **[ISO/IEC 23894](reference_iso_23894.md)** —
+  both unchanged (edition 1, stage 60.60); SC 42 lists 55 projects under development; ISO/IEC CD
+  25870 on AI incident reporting data moved to stage 30.60.
+- **[Council of Europe AI Convention](reference_coe_ai_convention.md)** — treaty chart, status
+  as of 4 December 2026: 21 signatories, two ratifications, not in force; the steering committee
+  CDNET lists its third plenary for 6–8 April 2027. **[GDPR](reference_gdpr.md)** — unamended;
+  added to the case law: the Advocate General's opinion of 15 October 2026 in C-568/25
+  *Universal Versand* — excluding payment methods on the basis of a solely automated
+  default-risk assessment can be a decision under Art. 22(1); an opinion, no judgment yet; also
+  noted: the judgment of 5 November 2026 in C-205/25 on access under Art. 15 to data held by a
+  supervisory authority. The Digital Omnibus data part still awaits a committee decision in
+  Parliament; the EDPB published its final template for cross-regulatory cooperation agreements
+  (2 December 2026). New anchor on Art. 32 and post-quantum cryptography: the FAQ on the EU
+  roadmap says the transition helps ensure compliance with the GDPR; the GDPR itself names no
+  algorithm and no date.
+- **[Start page](index.md)** and **[Standards at a glance](at-a-glance.md)** — a notice on
+  the move to post-quantum cryptography, with the US, industry, EU and UK statements, and links
+  to the four pages that cover it.
+- **Watched source list** — new targets: for the NIST AI RMF source the NIST CSRC news list,
+  whose watch hint covers cryptography as well as AI; for the CRA source ENISA's certification
+  page with the ECCG's Agreed Cryptographic Mechanisms; for DORA the Commission's page on
+  post-quantum cryptography, the NCSC news feed and the G7 Cyber Expert Group's collection page;
+  for the GDPR source the Court of Justice's InfoCuria list of opinions and decisions on the
+  protection of personal data; for Switzerland the BAKOM page on AI, which links the Federal
+  Council media releases, and the Fedlex list of ongoing consultations; for the UK six targets —
+  the Parliament bills register, the ICO's news and consultation lists, the CMA's publications,
+  the NCSC's topic list on AI and Ofcom's page on its approach to AI.
+
 ## 2026-11-12 — New page: GDPR for AI systems; EU AI Act: education and health sector sections, Art. 2(8) research-and-testing exclusion {#2026-11-12-eu-ai-act-art-28-research-and-testing-exclusion-celex-for-the-digital-omnibus}
 
 **`baseline`** for the new page · **`substantive`** for the EU AI Act page (enriched, then

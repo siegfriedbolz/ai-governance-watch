@@ -22,6 +22,52 @@ back to a verifiable observation of a public source at a documented point in tim
 > [LinkedIn](https://www.linkedin.com/in/sbolz/) ·
 > [GitHub](https://github.com/siegfriedbolz/ai-governance-watch)
 
+!!! warning "In focus: the move to post-quantum cryptography (December 2026)"
+    On 2 December 2026 the US Office of the National Cyber Director, the NSA and CISA
+    stated that US AI companies had disclosed discoveries that impact the security of
+    some cryptography in use — in their assessment not an immediate and widespread
+    threat — and said it is incumbent on industry and government to work together to
+    upgrade digital infrastructure expeditiously ([joint
+    statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)).
+    The NSA advises owners, operators and vendors of national security systems to
+    accelerate the transition to post-quantum cryptography immediately ([press
+    release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)).
+    Nine technology companies, among them Amazon, Anthropic, Apple, Google, Microsoft
+    and OpenAI, support the US guidance to move to the algorithms in NIST's post-quantum
+    standards ([joint
+    statement](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)).
+    On 5 December Anthropic and OpenAI added that their researchers had separately found
+    weaknesses in some of the cryptography that protects the internet, that these
+    findings do not affect NIST's post-quantum standards and are not an immediate threat
+    to the public, and that both companies are bringing forward the migration of their
+    own systems to the first half of 2027
+    ([statement](https://www.anthropic.com/news/joint-statement-cryptography)).
+
+    In the EU, the Member States' [coordinated
+    roadmap](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography)
+    recommends initial national transition roadmaps by the end of 2026 and the
+    transition of high-risk use cases by the end of 2030 (Commission [policy
+    page](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography));
+    the Commission's [Quantum Act
+    proposal](https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act) of
+    25 November 2026 would oblige the Member States to implement their commitments under
+    that roadmap and to report their preparedness — a proposal, not law; and the EU
+    certification list of agreed cryptographic mechanisms, [version
+    3.0](https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en)
+    of December 2026, lists post-quantum algorithms as recommended, the lattice-based
+    ones combined with a classical mechanism. The UK NCSC says organisations with
+    high-value data, critical systems or complex technical dependencies should work
+    towards its timelines, completing the highest-priority actions by 1 January 2031
+    ([statement](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)).
+
+    **Where this library covers it:** [DORA](reference_dora.md) — the rule that
+    cryptography must be changeable, with the EU, UK and G7 roadmaps for the financial
+    sector; [NIST ITL landscape](reference_nist_itl_landscape.md) — NIST's post-quantum
+    standards and the US federal deadlines; [Cyber Resilience Act](reference_eu_cra.md)
+    — cryptography in products and the EU list of agreed mechanisms;
+    [GDPR](reference_gdpr.md) — Art. 32 for personal data that must stay confidential
+    for years.
+
 !!! tip "How to use this library"
     New here? Start with **[Standards at a glance](at-a-glance.md)** to compare
     all thirteen, or browse the **[glossary](glossary.md)**. Use the **search** (top
@@ -109,7 +155,7 @@ back to a verifiable observation of a public source at a documented point in tim
 
     No Swiss AI act yet: the technology-neutral DSG applied to AI by the EDÖB,
     the Federal Council's sectoral decision (2025), and the ratification path
-    for the Council of Europe AI Convention — consultation draft due end of 2026.
+    for the Council of Europe AI Convention — consultation planned for spring 2027.
 
 -   **[Council of Europe AI Convention (CETS 225)](reference_coe_ai_convention.md)**
 
