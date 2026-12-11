@@ -18,8 +18,8 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ## 2026-12-11 — NIST: draft SI RMF 2.0, the successor to AI RMF 1.0; COSIS control overlays in draft; Privacy Framework 1.1; tighter post-quantum timeline announced
 
-**`substantive`** for the NIST AI RMF and NIST ITL pages (both re-observed 2026-12-11; the other eleven pages
-were not re-observed)
+**`substantive`** for the NIST AI RMF and NIST ITL pages (both re-observed 2026-12-11) and, as additions
+without re-observation, for the UK and EU AI Act pages; the other nine pages were not re-observed
 
 - **[NIST AI RMF](reference_nist_ai_rmf.md)** — re-observed. NIST released the **initial public draft of the
   SI RMF 2.0** (NIST SP 2400-101 ipd, 2026-12-09), the successor to AI RMF 1.0; comments until 8 February 2027,
@@ -37,6 +37,14 @@ were not re-observed)
   **Post-quantum:** NIST's statement of 3 December 2026 announces a revised and more aggressive deprecation
   timeline for quantum-vulnerable algorithms. NIST's programme and standards pages were updated on
   9 December 2026.
+- **[UK](reference_uk_ai_white_paper.md)** — addition (page not re-observed): the ICO's guidance on automated
+  decision-making is **final** since 9 December 2026. The UK GDPR anchor and the checklist now keep apart the
+  two questions the guidance keeps apart: meaningful human involvement before a decision is applied, and human
+  intervention that can change a solely automated decision the person challenges.
+- **[EU AI Act](reference_eu_ai_act.md)** — addition (page not re-observed): the Commission's proposal for a
+  European Product Act, COM(2026) 1184 of 10 December 2026, would amend the AI Act — Art. 47 (EU declaration of
+  conformity) deleted, a new Art. 47a would put the declaration into a digital product passport. A proposal,
+  not law.
 - **Watched sources** — the NIST AI RMF entry now watches the SI RMF landing page; the NIST ITL entry adds
   NIST's post-quantum page.
 
