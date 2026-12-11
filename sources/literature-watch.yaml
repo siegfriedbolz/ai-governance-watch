@@ -39,20 +39,20 @@ sources:
       - url: "https://ai-challenges.nist.gov/aria"
         adapter: html_extraction
         kind: landing_page
-        watch_hint: "ARIA is an evaluation programme, not the framework; a revised AI RMF never shows up here. Hand-check: https://www.nist.gov/itl/ai-risk-management-framework (\"under revision\" banner, new document number). The server answers automated clients with HTTP 404 (and its root with a redirect loop) while a browser gets the page — report that as unreadable, never as removed, and read it in a browser. The page's schedule ends with the pilot summary of summer 2025; the pilot report itself is NIST AI 700-2 (published 2025-11-13); our reading: later ARIA results are more likely to appear as NIST publications than on this page. Target switched on 2026-11-12 from https://github.com/usnistgov/ARIA, which returns 404."
+        watch_hint: "ARIA is an evaluation programme, not the framework; the framework's successor (SI RMF 2.0, NIST SP 2400-101 ipd) is announced on the SI RMF landing page, not here. Hand-check: https://www.nist.gov/itl/si-risk-management-framework. The server answers automated clients with HTTP 404 (and its root with a redirect loop) while a browser gets the page — report that as unreadable, never as removed, and read it in a browser. The page's schedule ends with the pilot summary of summer 2025; the pilot report itself is NIST AI 700-2 (published 2025-11-13); our reading: later ARIA results are more likely to appear as NIST publications than on this page. Target switched on 2026-11-12 from https://github.com/usnistgov/ARIA, which returns 404."
         note: "NIST ARIA (Assessing Risks and Impacts of AI) programme homepage — evaluation plan, schedule and resources of NIST's AI risk and impact evaluation. Not the Playbook: the AI RMF Playbook is a web resource on the AI Resource Center (see the airc.nist.gov target)."
       - url: "https://airc.nist.gov/airmf-resources/playbook/"
         adapter: html_extraction
         kind: landing_page
         check_interval_days: 14
-        watch_hint: "A revised Playbook or an AI RMF 2.0 would be announced here and on airc.nist.gov/ before the old URL changes; a new framework version gets a new publication number (AI 100-1 rev. or a new AI 100-x). Hand-check the AIRC home page and the NIST AI publications list when this page is silent for a full cadence."
+        watch_hint: "The Playbook is written against AI RMF 1.0; the page says it will be updated after the framework is revised, and per the SI RMF landing page NIST plans to revise several companion resources once a final SI RMF is released. A new framework version carries a number in the SP 2400 series (2.0 draft: SP 2400-101 ipd), not an AI 100-x number. Hand-check the SI Resource Center home page (https://airc.nist.gov/), which announces framework releases, when this page is silent for a full cadence."
         note: "AI RMF Playbook (interactive, living web resource on the AIRC) — the actual Playbook target; also the place a revised AI RMF would surface first."
-      - url: "https://www.nist.gov/itl/ai-risk-management-framework"
+      - url: "https://www.nist.gov/itl/si-risk-management-framework"
         adapter: html_extraction
         kind: landing_page
         check_interval_days: 14
-        watch_hint: "The landing page says the framework is under revision (White House AI Action Plan) without a date. The successor will carry a new number and a new nvlpubs URL, so this page must be read, not fingerprinted: look for a new \"AI RMF\" item, a public-comment call, or a changed version line."
-        note: "AI RMF landing page — version, errata, crosswalk announcements."
+        watch_hint: "Since 2026-12-09 the page announces the SI RMF 2.0 initial public draft (NIST SP 2400-101 ipd, comments to 2027-02-08). Our expectation: the next stage keeps the number with a new suffix (a second draft or the final SP 2400-101). NIST plans to revise several companion resources (Playbook, Roadmap, Crosswalk, Perspectives) once 2.0 is final — read the page, do not fingerprint it. The former address https://www.nist.gov/itl/ai-risk-management-framework served the same page without a redirect on 2026-12-11; NIST's own links use this one. The page's webinar link points to an /events/2027/01/ address that redirects to the December 2026 event, and the first PDF link in its opening paragraph is an e-mail safelinks redirect — cite the nvlpubs URL. Target switched on 2026-12-11."
+        note: "SI RMF (formerly AI RMF) landing page — version, drafts and comment calls, errata, crosswalk announcements."
       - url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
         adapter: html_extraction
         kind: document
@@ -209,13 +209,18 @@ sources:
       - url: "https://www.nist.gov/super-intelligence/nist-information-technology-laboratory-itl-si-program"
         adapter: html_extraction
         kind: landing_page
-        watch_hint: "The programme page changes rarely; standards-landscape briefings and zero drafts are posted as separate news items and documents under new URLs. Hand-check the AI Standards page and the NIST AI news list. Target switched on 2026-11-12: the former target https://www.nist.gov/artificial-intelligence/nist-information-technology-laboratory-itl-ai-program redirects here since 2026-09-30 ('ITL SI Program', Executive Order 14434). A further rename would again appear only as a redirect — check that this URL still answers without one."
+        watch_hint: "The programme page changes rarely; standards-landscape briefings and zero drafts are posted as separate news items and documents under new URLs. Hand-check the AI Standards page and the NIST AI news list. Target switched on 2026-11-12: the former target https://www.nist.gov/artificial-intelligence/nist-information-technology-laboratory-itl-ai-program redirects here since 2026-09-30 ('ITL SI Program', Executive Order 14434). A further rename would again appear only as a redirect — check that this URL still answers without one. The update of 2026-12-09 put the SI RMF 2.0 announcement at the top and dropped the TEVV-Athlon call: compare the impact-area link lists item by item."
         note: "ITL AI program overview — standards-landscape updates, webinars, priorities."
       - url: "https://www.nist.gov/super-intelligence/super-intelligence-standards"
         adapter: html_extraction
         kind: news_feed
         note: "NIST SI (formerly AI) Standards page — dated list of standards-effectiveness reports, zero drafts, CAISI initiatives and webinars; compare new items against the page's Recent Changes."
-        watch_hint: "Items link to documents under nvlpubs or nist.gov/system/files with their own URLs; the page itself only gains a line. Target switched on 2026-11-12: the former target https://www.nist.gov/artificial-intelligence/ai-standards redirects here since 2026-09-30 ('SI Standards', Executive Order 14434); the move dropped at least one line (the CAISI agent-initiative item) — compare the item list against the page's Recent Changes, never assume a renamed page is unchanged."
+        watch_hint: "Items link to documents under nvlpubs or nist.gov/system/files with their own URLs; the page itself only gains a line. Target switched on 2026-11-12: the former target https://www.nist.gov/artificial-intelligence/ai-standards redirects here since 2026-09-30 ('SI Standards', Executive Order 14434); the move dropped at least one line (the CAISI agent-initiative item) — compare the item list against the page's Recent Changes, never assume a renamed page is unchanged. The update of 2026-12-09 dropped the AI 300-1 line as well; the Zero Drafts project page still lists that draft."
+      - url: "https://www.nist.gov/pqc"
+        adapter: html_extraction
+        kind: landing_page
+        note: "NIST post-quantum cryptography page — NIST's own statements on the post-quantum transition (an 'Update' line at the top), with links to NIST's release of the three standards, the CSRC post-quantum project and the NCCoE migration project."
+        watch_hint: "A NIST statement on post-quantum cryptography can appear here as an 'Update' line without an item on the CSRC news list or the super-intelligence topic list (example: the statement on recent cryptographic research of 2026-12-03). Read the update line and open what it links. NIST has announced a revised, more aggressive deprecation timeline for quantum-vulnerable algorithms; check this page and the CSRC project page https://csrc.nist.gov/projects/post-quantum-cryptography for it on every pass."
 
   - id: uk_ai_white_paper
     domain: "UK jurisdiction"

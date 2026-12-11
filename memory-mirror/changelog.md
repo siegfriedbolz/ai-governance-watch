@@ -16,6 +16,28 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-11 — NIST: draft SI RMF 2.0, the successor to AI RMF 1.0; COSIS control overlays in draft; Privacy Framework 1.1; tighter post-quantum timeline announced
+
+**`substantive`** for the NIST AI RMF and NIST ITL pages (both re-observed 2026-12-11; the other eleven pages
+were not re-observed)
+
+- **[NIST AI RMF](reference_nist_ai_rmf.md)** — re-observed. NIST released the **initial public draft of the
+  SI RMF 2.0** (NIST SP 2400-101 ipd, 2026-12-09), the successor to AI RMF 1.0; comments until 8 February 2027,
+  webinar on 15 December 2026. It keeps the four functions and the 72 subcategory numbers of 1.0; NIST's news
+  release calls it backward-compatible, the draft says the changes are intended to be. MAP 4.2 now asks for a
+  registry of internal risk controls for proprietary and third-party components; MEASURE 3.3 adds that
+  overrides of system outputs are tracked and measured. RMF 1.0 remains the published final
+  version until 2.0 is final.
+- **[NIST ITL landscape](reference_nist_itl_landscape.md)** — re-observed. **NIST IR 8605 and 8605A** (initial
+  public drafts, 2026-12-11): the COSIS control overlays for SI systems on the SP 800-53 baseline — the
+  methodology and an overlay for predictive systems; comments until 12 February 2027. **NIST Privacy Framework
+  1.1** (CSWP 40, final, 2026-12-08), with a section on privacy risks in machine-learning systems.
+  **Post-quantum:** NIST's statement of 3 December 2026 announces a revised and more aggressive deprecation
+  timeline for quantum-vulnerable algorithms. NIST's programme and standards pages were updated on
+  9 December 2026.
+- **Watched sources** — the NIST AI RMF entry now watches the SI RMF landing page; the NIST ITL entry adds
+  NIST's post-quantum page.
+
 ## 2026-12-04 — EU AI Act: two new prohibitions apply; post-quantum cryptography on the DORA, NIST, CRA and GDPR pages; CRA guidance in the Official Journal and first CRA standards; Switzerland: consultation planned for spring 2027; UK regulators on consumer AI agents
 
 **`substantive`** for the EU AI Act, CRA, DORA, NIST AI RMF, UK, Switzerland and GDPR pages ·

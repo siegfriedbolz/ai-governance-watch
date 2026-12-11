@@ -8,7 +8,7 @@ Each standard has its own page with an audit-oriented summary, a plain-language 
 - [Standards at a glance](https://siegfriedbolz.github.io/ai-governance-watch/at-a-glance/): side-by-side comparison of all thirteen — type, binding vs voluntary, jurisdiction, status, and what each governs.
 
 ## Frameworks & management systems
-- [NIST AI RMF](https://siegfriedbolz.github.io/ai-governance-watch/reference_nist_ai_rmf/): NIST's voluntary AI Risk Management Framework (AI RMF 1.0, NIST AI 100-1, 2023) — GOVERN / MAP / MEASURE / MANAGE, trustworthy-AI characteristics, and the Generative AI Profile (NIST AI 600-1, 2024).
+- [NIST AI RMF](https://siegfriedbolz.github.io/ai-governance-watch/reference_nist_ai_rmf/): NIST's voluntary AI Risk Management Framework (AI RMF 1.0, NIST AI 100-1, 2023) — GOVERN / MAP / MEASURE / MANAGE, trustworthy-AI characteristics, and the Generative AI Profile (NIST AI 600-1, 2024); its successor, the SI RMF 2.0 (NIST SP 2400-101), is an initial public draft since 2026-12-09 (comments to 2027-02-08).
 - [ISO/IEC 42001](https://siegfriedbolz.github.io/ai-governance-watch/reference_iso_42001/): the world's first certifiable AI Management System (AIMS) standard (2023); Annex SL structure, Annex A controls, Statement of Applicability, certification cycle; not itself harmonised under the EU AI Act — EN 18286:2026 layers on it.
 - [ISO/IEC 23894](https://siegfriedbolz.github.io/ai-governance-watch/reference_iso_23894/): guidance on managing AI-specific risk across the lifecycle (2023); the "how-to" companion to ISO 31000 and ISO/IEC 42001.
 
@@ -24,7 +24,7 @@ Each standard has its own page with an audit-oriented summary, a plain-language 
 ## Agentic, thresholds & landscape
 - [CSA Agentic Profile](https://siegfriedbolz.github.io/ai-governance-watch/reference_csa_agentic_profile/): the Cloud Security Alliance's draft extension of the NIST AI RMF to agentic AI (AG-GV / AG-MP / AG-MS / AG-MG).
 - [Berkeley CLTC](https://siegfriedbolz.github.io/ai-governance-watch/reference_berkeley_cltc/): UC Berkeley Center for Long-Term Cybersecurity work on intolerable-risk thresholds and AI-enabled cyber-threat thresholds (Bayesian-network method).
-- [NIST ITL Standards Landscape](https://siegfriedbolz.github.io/ai-governance-watch/reference_nist_itl_landscape/): NIST's map of the global AI-standards field — a meta-source used to spot new standards worth tracking; also NIST's post-quantum cryptography strand (IR 8547, FIPS 203–205, CSWP 39 on crypto agility).
+- [NIST ITL Standards Landscape](https://siegfriedbolz.github.io/ai-governance-watch/reference_nist_itl_landscape/): NIST's map of the global AI-standards field — a meta-source used to spot new standards worth tracking; also NIST's post-quantum cryptography strand (IR 8547, FIPS 203–205, CSWP 39 on crypto agility) and the COSIS control overlays for AI systems (NIST IR 8605 drafts).
 
 ## Reference
 - [AI audit for enterprise CMS](https://siegfriedbolz.github.io/ai-governance-watch/ai-audit-for-cms/): how these standards apply to AI features in enterprise CMS / Adobe Experience Manager.
