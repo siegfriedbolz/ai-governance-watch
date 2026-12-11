@@ -26,7 +26,9 @@ were not re-observed)
   webinar on 15 December 2026. It keeps the four functions and the 72 subcategory numbers of 1.0; NIST's news
   release calls it backward-compatible, the draft says the changes are intended to be. MAP 4.2 now asks for a
   registry of internal risk controls for proprietary and third-party components; MEASURE 3.3 adds that
-  overrides of system outputs are tracked and measured. RMF 1.0 remains the published final
+  overrides of system outputs are tracked and measured. The draft rewords the subcategories throughout and lists
+  eight trustworthiness characteristics: "fair" is redefined, and "accurate, with systematic error managed" is
+  new. RMF 1.0 remains the published final
   version until 2.0 is final.
 - **[NIST ITL landscape](reference_nist_itl_landscape.md)** — re-observed. **NIST IR 8605 and 8605A** (initial
   public drafts, 2026-12-11): the COSIS control overlays for SI systems on the SP 800-53 baseline — the
