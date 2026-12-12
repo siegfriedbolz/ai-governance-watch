@@ -41,10 +41,19 @@ without re-observation, for the UK and EU AI Act pages; the other nine pages wer
   decision-making is **final** since 9 December 2026. The UK GDPR anchor and the checklist now keep apart the
   two questions the guidance keeps apart: meaningful human involvement before a decision is applied, and human
   intervention that can change a solely automated decision the person challenges.
-- **[EU AI Act](reference_eu_ai_act.md)** — addition (page not re-observed): the Commission's proposal for a
+- **[EU AI Act](reference_eu_ai_act.md)** — additions (page not re-observed): the Commission's proposal for a
   European Product Act, COM(2026) 1184 of 10 December 2026, would amend the AI Act — Art. 47 (EU declaration of
   conformity) deleted, a new Art. 47a would put the declaration into a digital product passport. A proposal,
-  not law.
+  not law. The [application timeline](reference_eu_ai_act.md#application-timeline-as-amended-by-the-omnibus)
+  now also says when the high-risk regime reaches systems already on the market (read 2026-12-12): Art. 111(2),
+  as replaced by the Digital Omnibus, applies the Act to high-risk systems placed on the market or put into
+  service before the date of application of Chapter III only if, as from that date, their designs change
+  significantly; the text as published in 2024 named 2 August 2026. Art. 113 now sets Chapter III, Sections 1
+  to 3, to apply from 2 December 2027 (Annex III) and 2 August 2028 (Annex I) — in our reading the cut-offs.
+  Recital 39 of the Omnibus reads the cut-off per type and model. Also new: the Art. 2(2) limit for products
+  under Annex I Section B, which since the Omnibus includes the Machinery Regulation (EU) 2023/1230; Art. 113,
+  third paragraph, point (d) (Arts. 102 to 110 from 27 July 2026); and a checklist item for systems already on
+  the market.
 - **Watched sources** — the NIST AI RMF entry now watches the SI RMF landing page; the NIST ITL entry adds
   NIST's post-quantum page.
 
