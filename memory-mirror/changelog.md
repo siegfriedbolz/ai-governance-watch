@@ -19,8 +19,8 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 ## 2026-12-14 — CETS 225: third ratification (Albania); CRA: FAQ on conformity assessment; DORA: BaFin dates for the post-quantum transition; EU AI Act: German implementing act; GDPR: General Court in T-8/24 and the PANAME privacy-audit tool; Switzerland: consultation on DSG remedies
 
 **`substantive`** for the CETS 225, CRA, DORA, EU AI Act, GDPR, UK and Switzerland pages, **`editorial`** for the CSA,
-NIST ITL and NIST AI RMF pages — all as additions without re-observation; the ISO/IEC 42001, ISO/IEC 23894 and Berkeley CLTC
-pages were not touched
+NIST ITL, NIST AI RMF and Berkeley CLTC pages — first as additions without re-observation, then, later the same day, with a
+re-observation of all watched sources (last item below); the ISO/IEC 42001 and ISO/IEC 23894 pages were not touched
 
 - **[Council of Europe AI Convention (CETS 225)](reference_coe_ai_convention.md)** — the Treaty Office's
   [monthly overview](https://www.coe.int/en/web/conventions/recent-changes-for-treaties-monthly-summary) lists Albania's ratification under 11 December 2026: the third ratification and the
@@ -105,6 +105,22 @@ pages were not touched
   BSI's press feed for the NIST ITL page, ANSSI's guide catalogue on MesServicesCyber for the CSA page, BaFin's news items for DORA,
   BaFin's page on AI market surveillance for the EU AI Act page and the AISI Deutschland page for the NIST ITL page; bafin.de,
   cyber.gouv.fr, messervices.cyber.gouv.fr, europol.europa.eu and bsi.bund.de added to the source-domain allowlist.
+- **Re-observation of all watched sources (later the same day)** — no new act, standard or guidance since the last pass on any
+  page. In the registers: a [corrigendum of 26 November 2026](https://data.europa.eu/eli/reg_del/2025/1190/corrigendum/2026-11-26/oj) to the DORA regulatory
+  technical standards on threat-led penetration testing, [Commission Delegated Regulation (EU) 2025/1190](https://data.europa.eu/eli/reg_del/2025/1190/oj); it
+  changes, among other things, Art. 7(1)(f)(iv) — external testers may not be employed by, or provide services to, *a provider*
+  that simultaneously performs blue team tasks for an entity involved in the test (the published text said *a threat intelligence
+  provider*). **Gap closed:** these standards had not been on the [DORA page](reference_dora.md); they are now an anchor — who has
+  to test, who may test and the documents each phase produces. **Added, though older than the last pass:** the Commission's
+  [Action Plan on Cybersecurity and Artificial Intelligence](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0577) (COM(2026) 577, 7 July 2026) on the
+  [EU AI Act](reference_eu_ai_act.md), DORA and [CRA](reference_eu_cra.md) pages — a policy document, not law: an EU evaluation
+  capacity for AI models (2027), a blueprint for structured access to advanced AI capabilities and a testing platform (both dated
+  Q4 2026), and the EU Grand Challenge on AI-assisted vulnerability remediation, [launched on 11 December 2026](https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity);
+  ENISA's [Technical Competence Requirements for CRA Notified Bodies](https://www.enisa.europa.eu/publications/technical-competence-requirements-for-cra-notified-bodies) (June 2026) on the CRA page; and the Cloud
+  Security Alliance's paper on post-quantum key management and three ANSSI technical sheets of 2 February 2026 on the post-quantum
+  transition of TLS 1.3, SSHv2 and IPsec on the [NIST ITL page](reference_nist_itl_landscape.md). Not read: the
+  ISO catalogue pages for ISO/IEC 42001 and ISO/IEC 23894 (bot challenge) and the CETS 225 treaty chart (its data did not load);
+  those three pages keep their observation date of 4 December 2026.
 
 ---
 

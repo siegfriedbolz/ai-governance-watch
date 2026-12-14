@@ -315,11 +315,12 @@ sources:
         adapter: eurlex_celex
         kind: legal_search
         note: "EUR-Lex 'all documents' view of DORA: RTS/ITS and delegated acts adopted on its basis, each under its own number."
-        watch_hint: "EUR-Lex answers automated clients with an AWS WAF challenge (HTTP 202) — read in the browser pane or resolve through the Publications Office Cellar; never bypass the challenge. A register search for acts amending DORA does not return proposals whose title does not name it: COM(2025) 837 (Digital Omnibus), Art. 8, would amend Art. 19 — check omnibus proposals by hand."
+        watch_hint: "EUR-Lex answers automated clients with an AWS WAF challenge (HTTP 202) — read in the browser pane or resolve through the Publications Office Cellar; never bypass the challenge. A register search for acts amending DORA does not return proposals whose title does not name it: COM(2025) 837 (Digital Omnibus), Art. 8, would amend Art. 19 — check omnibus proposals by hand. The family is the register's own list: query the base act and every delegated and implementing act the register shows as supplementing or implementing it, whether or not the reference page names it — a corrigendum to a family act (for example to Delegated Regulation (EU) 2025/1190 on threat-led penetration testing) appears only in that act's result."
       - url: "https://www.eba.europa.eu/publications-and-media/press-releases"
         adapter: html_extraction
         kind: news_feed
         note: "EBA press releases — joint ESA statements (e.g. JC 2026 25 on frontier AI), CTPP designations, guidelines; compare new DORA/AI items against the page's Recent Changes."
+        watch_hint: "The list and the RSS feed can be served without any item when the page is called without a page parameter; call the list with ?page=0. A list without items is unreadable, not a list without news."
       - url: "https://www.esma.europa.eu/press-news/esma-news"
         adapter: html_extraction
         kind: news_feed

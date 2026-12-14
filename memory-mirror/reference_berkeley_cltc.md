@@ -8,9 +8,12 @@ source_url: "https://cltc.berkeley.edu/program/ai-security-initiative/"
 about_type: CreativeWork
 about_identifier: "CLTC AI risk-threshold and profile publications"
 about_jurisdiction: "International"
-last_observed_at: "2026-12-04T00:00:00Z"
-last_observed_commit_or_version: "Toward Risk Thresholds for AI-Enabled Cyber Threats (white paper, 2026-01-22; arXiv 2601.17225); Intolerable Risk Threshold Recommendations (2025-02-03); Agentic AI Risk-Management Standards Profile (2026-02); Evaluation of Frontier AI Company Practices Using the GPAI Profile v1.2 (Apr 2026); AIxCyber Threat Scenarios 2027–2029 (2026-05-18); AgentWatch (2026-06-30); AI Risk Governance for Investors and Corporate Boards (2026-08-12); Closing Gaps Across the Ecosystem — AI-powered NCII and CSAM (2026-09-15); blog post 'Who Decides How to Respond during a Cyber Crisis? What Three Tabletop Exercises Revealed About AI-Enabled Cybercrime' (Baram/Manky, 2026-10-20); publications list re-read 2026-11-12 (served at /research/research-library/): newest item still the blog post of 2026-10-20; research library re-read 2026-12-04: newest item the white paper 'When Trust Becomes an Attack Surface: What a Tabletop Exercise Reveals about AI-Enabled Cybercrime' (Baram, 2026-11-19)"
+last_observed_at: "2026-12-14T00:00:00Z"
+last_observed_commit_or_version: "Toward Risk Thresholds for AI-Enabled Cyber Threats (white paper, 2026-01-22; arXiv 2601.17225); Intolerable Risk Threshold Recommendations (2025-02-03); Agentic AI Risk-Management Standards Profile (2026-02); Evaluation of Frontier AI Company Practices Using the GPAI Profile v1.2 (Apr 2026); AIxCyber Threat Scenarios 2027–2029 (2026-05-18); AgentWatch (2026-06-30); AI Risk Governance for Investors and Corporate Boards (2026-08-12); Closing Gaps Across the Ecosystem — AI-powered NCII and CSAM (2026-09-15); blog post 'Who Decides How to Respond during a Cyber Crisis? What Three Tabletop Exercises Revealed About AI-Enabled Cybercrime' (Baram/Manky, 2026-10-20); publications list re-read 2026-11-12 (served at /research/research-library/): newest item still the blog post of 2026-10-20; research library re-read 2026-12-04: newest item the white paper 'When Trust Becomes an Attack Surface: What a Tabletop Exercise Reveals about AI-Enabled Cybercrime' (Baram, 2026-11-19); re-observed 2026-12-14: research library and AI Security Initiative hub show no item later than the white paper of 2026-11-19"
 provenance_chain:
+  - timestamp: "2026-12-14T00:00:00Z"
+    pr: "manual re-observation (December 2026, second pass): research library and AI Security Initiative hub; no new item"
+    change: editorial
   - timestamp: "2026-12-04T00:00:00Z"
     pr: "manual re-observation (December 2026): research library and AI Security Initiative hub; one new white paper"
     change: editorial
@@ -35,7 +38,7 @@ provenance_chain:
 
 !!! info "Provenance & licence"
     **Source:** [CLTC AI Security Initiative](https://cltc.berkeley.edu/program/ai-security-initiative/) ·
-    **Last observed:** `2026-12-04` ·
+    **Last observed:** `2026-12-14` ·
     **Version:** Cyber-threat thresholds white paper (2026-01-22) ·
     **Status:** planned ·
     **Licence:** © UC Regents (CLTC), no explicit open licence (`facts-and-quotation`)
@@ -156,11 +159,11 @@ Indicative cross-references, **not** authoritative equivalences.
 
 | Date | Severity | What changed |
 | ---- | -------- | ------------ |
+| `2026-12-14` | editorial | Re-observed, nothing new: the [CLTC research library](https://cltc.berkeley.edu/research/research-library/) (`news_feed`) and the AI Security Initiative hub show no item later than the white paper of 2026-11-19 in the row below. |
 | `2026-12-04` | editorial | Research library (`news_feed`) re-read: one new item — the white paper [When Trust Becomes an Attack Surface: What a Tabletop Exercise Reveals about AI-Enabled Cybercrime](https://cltc.berkeley.edu/publication/when-trust-becomes-an-attack-surface-what-a-tabletop-exercise-reveals-about-ai-enabled-cybercrime/) (Gil Baram, 2026-11-19), the long form of the tabletop work behind the blog post of 2026-10-20: an exercise at UC Berkeley in December 2024 with 22 participants; AI amplifies existing fraud and impersonation techniques and compresses the time available for verification. Publication page and the executive summary of the paper (28 pages) read. AI Security Initiative hub (`landing_page`): no dated item from October to December 2026 found. No new threshold or profile publication in the list. |
 | `2026-11-12` | editorial | Re-observed, nothing new: the [CLTC research library](https://cltc.berkeley.edu/research/research-library/) (`news_feed`) still has the blog post of 2026-10-20 on three tabletop exercises as its newest item; no white paper since *Closing Gaps Across the Ecosystem*, which the library lists under 2026-09-14 and CLTC's announcement under 2026-09-15. Two links now point to their current addresses instead of redirecting ones (the research library; the AIxCyber Threat Scenarios publication page), and so does the research-library watch target in `literature-watch.yaml`. The AI Security Initiative hub was not re-read. |
 | `2026-10-30` | editorial | Research library (`news_feed`, now served at `/research/research-library/` — the old `/publications/` URL redirects) and the AI Security Initiative hub re-read: one new item since 2026-09-15, the blog post **Who Decides How to Respond during a Cyber Crisis?** (Baram/Manky, 2026-10-20) on three tabletop exercises about AI-enabled cybercrime — decisions arrive before attribution, so decision rights must be settled in advance. No new white paper; the thresholds, agentic-profile and evaluation papers are unchanged. The library lists *Closing Gaps Across the Ecosystem* as 2026-09-14 while the report page says 2026-09-15 — the page date is kept. |
 | `2026-09-21` | editorial | Added the AI Security Initiative report **Closing Gaps Across the Ecosystem** (2026-09-15) on AI-powered nonconsensual intimate images and CSAM — a four-layer ecosystem model (human, model, deployment, distribution) with federal and state regulatory recommendations; extends the initiative's threshold work into content harms and platform liability. Rest of the page not re-observed. |
-| `2026-09-05` | substantive | Four newer CLTC publications captured: **Evaluation of Frontier AI Company Practices Using the General-Purpose AI Risk-Management Standards Profile v1.2** (April 2026) — CLTC's own profile applied as an assessment instrument to frontier developers; **AIxCyber Threat Scenarios 2027–2029** (2026-05-18), the scenario companion to the cyber-thresholds paper; **AgentWatch** (2026-06-30), a privacy/security evaluation of browser-based agents; and **AI Risk Governance for Investors and Corporate Boards** (2026-08-12, updated 2026-08-26). The Agentic AI Risk-Management Standards Profile (Feb 2026) now has a direct PDF link, and the cyber-thresholds white paper is also on arXiv (2601.17225). |
 
 ## Sources
 
