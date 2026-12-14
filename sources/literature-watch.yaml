@@ -105,6 +105,11 @@ sources:
         adapter: html_extraction
         kind: landing_page
         note: "Enforcement framework page — AI Office tools (complaints, whistleblower, downstream-provider channel), requests for information, proceedings under Art. 92/101 and Implementing Regulation (EU) 2026/1755."
+      - url: "https://www.bafin.de/DE/unternehmen-maerkte/aufsicht/alle-unternehmen/ki-marktueberwachung/ki-marktueberwachung_node.html"
+        adapter: html_extraction
+        kind: landing_page
+        note: "BaFin page on its role as market surveillance authority for AI systems directly connected with a regulated financial activity (German, published 2026-07-29, last changed 2026-11-23 on 2026-12-14) — scope under section 2(3) KI-MIG, the focus on Arts. 5, 50 and 4 of the Act and, from 2 December 2027, the high-risk systems of Annex III point 5(b) and (c); links the German implementing act (BGBl. 2026 I Nr. 223)."
+        watch_hint: "Compare the page's 'Letzte Änderung' date and its link list with the last capture. BaFin announces AI items in its Meldungen list (watch target of the DORA source), not in the RSS feed 'Aufsichtsrecht und Aufsichtspraxis'. The implementing act itself is on recht.bund.de, which is not on the source-domain allowlist: check BGBl. Teil I by hand for amendments to the KI-MIG and for implementing ordinances (section 13(4))."
 
   - id: iso_42001
     domain: "ISO/IEC 42001 (AIMS)"
@@ -154,6 +159,11 @@ sources:
         kind: news_feed
         note: "OWASP GenAI Security Project news — LLM and Agentic Top 10 releases, Agent Control Standard, State of Agentic AI Security; the agentic-security counterpart to the CSA profile."
         watch_hint: "Announcements name a resource before its page exists; the downloadable documents sit behind /download/<id>/ with stable ids and swapped files — record the version and date from the announcement."
+      - url: "https://messervices.cyber.gouv.fr/catalogue"
+        adapter: html_extraction
+        kind: news_feed
+        note: "ANSSI guide catalogue on MesServicesCyber (French and English) — ANSSI guides and Back to Basics documents on AI systems and agents, such as 'Securing an agentic AI system' (v1.0, 2026-10-30); the filter 'Intelligence artificielle' narrows the list. Guides on post-quantum cryptography found here belong on the NIST ITL page."
+        watch_hint: "ANSSI guides appear here without an item on the ANSSI news list (example: 'Securing an agentic AI system' of 2026-10-30). The catalogue shows no dates: the publication date ('Publié le') is only on each guide's page, so new entries are found by comparing the list of guide paths with the last capture, not by date. French and English versions are separate entries; /guides redirects to /catalogue."
 
   - id: berkeley_cltc
     domain: "Cyber Thresholds"
@@ -221,6 +231,21 @@ sources:
         kind: landing_page
         note: "NIST post-quantum cryptography page — NIST's own statements on the post-quantum transition (an 'Update' line at the top), with links to NIST's release of the three standards, the CSRC post-quantum project and the NCCoE migration project."
         watch_hint: "A NIST statement on post-quantum cryptography can appear here as an 'Update' line without an item on the CSRC news list or the super-intelligence topic list (example: the statement on recent cryptographic research of 2026-12-03). Read the update line and open what it links. NIST has announced a revised, more aggressive deprecation timeline for quantum-vulnerable algorithms; check this page and the CSRC project page https://csrc.nist.gov/projects/post-quantum-cryptography for it on every pass."
+      - url: "https://cyber.gouv.fr/actualites/"
+        adapter: html_extraction
+        kind: news_feed
+        note: "ANSSI news list (French) — ANSSI's opinions on post-quantum cryptography and AI, such as the opinion of 2026-12-04 on recent AI-enabled results and their impact on cryptography (sensitive systems migrated by the end of 2030; quantum threat in qualification requirements from 2027 and 2028), and G7 Cybersecurity Working Group publications; the tags 'Cryptographie post-quantique', 'Intelligence artificielle' and 'G7' filter the list."
+        watch_hint: "cyber.gouv.fr answers automated clients with an Incapsula bot challenge (HTTP 200 with an iframe, no list) — that is 'unreadable', never 'unchanged'; read in the browser pane, never bypass the challenge. Joint G7 documents sit under en/publications/jointly-led-international-publications with the PDF behind a redirect to an object store."
+      - url: "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Presse_Veranstaltungen.xml"
+        adapter: html_extraction
+        kind: news_feed
+        note: "BSI RSS feed of press releases, short notices and event notes (German, forty items) — BSI recommendations on quantum-safe cryptography and AI, such as the press release of 2026-12-03 advising a quick and consistent move to quantum-safe cryptography; read each new item on cryptography, post-quantum migration, AI and NIS 2."
+        watch_hint: "Technical guidance is published as separate pages that the feed need not announce: compare the version of TR-02102 (Kryptographische Verfahren, annual update) and the page 'Quantentechnologien und quantensichere Kryptografie' with the last capture by hand. On 2026-12-14 one automated request to a BSI page ended without a response (HTTP 000) while the feed answered — treat a failed fetch as 'unreadable' and retry, never as 'unchanged'."
+      - url: "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/aisi_node.html"
+        adapter: html_extraction
+        kind: news_feed
+        note: "Page of AISI Deutschland (AI Safety and Security Institute) on the BSI site (German) — its monthly bulletins 'Aktuelle KI-Sicherheitsthemen' and its publications, such as the paper on benchmarking LLMs in the context of cybersecurity; on 2026-12-14 the page listed four bulletins (08/2026 to 11/2026) and two publications, all read in full."
+        watch_hint: "A new bulletin appears as its own page under AISI/Blogeintraege/ and a publication as a BSI download page with its own address; compare the list item by item against the last capture and open each new entry. The BSI press feed (the target above) need not announce them."
 
   - id: uk_ai_white_paper
     domain: "UK jurisdiction"
@@ -318,6 +343,21 @@ sources:
         kind: news_feed
         note: "G7 Cyber Expert Group collection on gov.uk (HM Treasury) — the group's statements for the financial sector by year, among them the roadmap statement of January 2026 on the transition to post-quantum cryptography."
         watch_hint: "The collection page lists documents by year and carries its own 'Last updated' line with a change note per addition; the gov.uk content API (/api/content/government/collections/g7-cyber-expert-group) returns public_updated_at and the change history. The statements are also published by the other G7 finance ministries and central banks, sometimes on a different day. The group says it may revisit its timelines — a revised roadmap would appear as a new document, not as a change to the PDF of January 2026."
+      - url: "https://www.bafin.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?pageLocale=de&templateQueryString=&submit=&cl2Categories_Format=Aufsichtsmitteilung&sortOrder=searchDate_dt%20desc"
+        adapter: html_extraction
+        kind: news_feed
+        note: "BaFin supervisory communications (Aufsichtsmitteilungen) in force, newest first — the list the BaFin page 'Aufsichtsmitteilungen' links to. Source of Aufsichtsmitteilung 11/2026 (BA) of 2026-12-07 on ICT risks in the transition to post-quantum cryptography, which sets dated expectations for DORA entities; read each new (BA) item for DORA, ICT, AI and cryptography."
+        watch_hint: "The list appears to be sorted by date of last change (2026-12-14: an older communication with a 'geändert am' line stood among the newest) — compare item by item against the last capture. Communications are time-limited ('gilt bis'); a replacement appears under a new number. Readable for automated clients."
+      - url: "https://www.bafin.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?pageLocale=de&templateQueryString=&submit=&cl2Categories_Format=meldung&sortOrder=searchDate_dt%20desc"
+        adapter: html_extraction
+        kind: news_feed
+        note: "BaFin news items (Meldungen) and press releases, newest first — announcements that do not appear on the list of supervisory communications, such as the item of 2026-12-02 on the full repeal of the BAIT at the end of 2026 and the press release of 2026-07-29 on BaFin's new role as AI market surveillance authority under the German act implementing the AI Act. Read each new item on IT and ICT risk, DORA, cyber, AI and cryptography; set other items aside only after their teaser has been read."
+        watch_hint: "Ten items a page; most items are consumer warnings under the path /Verbrauchermitteilung/unerlaubte/ and can be skipped by path. Items carrying a 'geändert am' line are sorted by date of change, so an older item can stand among the newest — compare item by item against the last capture. The RSS feed 'Aufsichtsrecht und Aufsichtspraxis' did not carry the items of 2026-12-02 and 2026-12-07 on BAIT and post-quantum cryptography. Rapid paging returned HTTP 429 after about 36 pages on 2026-12-14: pause between pages, and treat 429 as unreadable until re-fetched."
+      - url: "https://www.europol.europa.eu/media-press/newsroom"
+        adapter: html_extraction
+        kind: news_feed
+        note: "Europol newsroom — publications of the Quantum Safe Financial Forum (QSFF) of Europol's European Cybercrime Centre, such as the report on prioritising post-quantum cryptography migration activities in financial services of 2026-01-21; most items are law-enforcement operations, read only those on cryptography, financial-sector cyber resilience and AI."
+        watch_hint: "The newsroom renders its list with JavaScript: the static HTML carries no items and the site's rss.xml returned an empty channel on 2026-12-14 — read the list in the browser pane (twelve items a page, dated). Reports also appear on the 'main reports' publication list, publications-events/main-reports, with their own addresses."
 
   - id: gdpr
     domain: "Data protection"
@@ -466,8 +506,14 @@ sources:
         adapter: html_extraction
         kind: landing_page
         check_interval_days: 14
-        watch_hint: "Single-page application — nothing to fingerprint; read in the browser pane and record the \"status as of\" date, the signature count, the ratification count and entry into force. The fifth ratification (with three CoE members) starts the three-month clock of Art. 30."
+        watch_hint: "Single-page application — nothing to fingerprint; read in the browser pane and record the \"status as of\" date, the signature count, the ratification count and entry into force. The fifth ratification (with three CoE members) starts the three-month clock of Art. 30. The chart loads its rows from a separate web service; when the page stays on \"Loading...\" the verdict is unreadable, and the monthly overview below gives the dated acts in the meantime."
         note: "Treaty Office chart — the only authoritative source for signatures, ratifications, declarations and entry into force. Single-page application: needs a browser-based fetch; store the 'status as of' date with every snapshot. Raise cadence to weekly once the fourth ratification appears."
+      - url: "https://www.coe.int/en/web/conventions/recent-changes-for-treaties-monthly-summary"
+        adapter: html_extraction
+        kind: news_feed
+        check_interval_days: 14
+        watch_hint: "Lists only the current month, item by item under dated headings (signatures, consents to be bound and denunciations of Council of Europe treaties); the month before is one 'Previous month' link away (e.g. /en/web/conventions/november). A pass that spans a month boundary reads both months back to the last observation. Search the items for 'CETS No. 225'; an entry names the state and the treaty; declarations are read in the chart."
+        note: "Treaty Office monthly overview of signatures and ratifications — the dated record of each new act for CETS 225; readable in the browser pane. Read alongside the chart, which stays the authoritative status."
       - url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601081"
         adapter: html_extraction
         kind: document

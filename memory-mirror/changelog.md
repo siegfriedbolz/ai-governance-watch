@@ -16,6 +16,97 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-14 — CETS 225: third ratification (Albania); CRA: FAQ on conformity assessment; DORA: BaFin dates for the post-quantum transition; EU AI Act: German implementing act; GDPR: General Court in T-8/24 and the PANAME privacy-audit tool; Switzerland: consultation on DSG remedies
+
+**`substantive`** for the CETS 225, CRA, DORA, EU AI Act, GDPR, UK and Switzerland pages, **`editorial`** for the CSA,
+NIST ITL and NIST AI RMF pages — all as additions without re-observation; the ISO/IEC 42001, ISO/IEC 23894 and Berkeley CLTC
+pages were not touched
+
+- **[Council of Europe AI Convention (CETS 225)](reference_coe_ai_convention.md)** — the Treaty Office's
+  [monthly overview](https://www.coe.int/en/web/conventions/recent-changes-for-treaties-monthly-summary) lists Albania's ratification under 11 December 2026: the third ratification and the
+  second by a Council of Europe member state. Still not in force — Art. 30(3) needs five, including three member
+  states. The treaty chart was not read; its "status as of" date and any declaration by Albania are open. The
+  [Switzerland page](reference_ch_ai_data_protection.md) follows the new count.
+- **[EU Cyber Resilience Act](reference_eu_cra.md)** — the Commission services published an
+  [FAQ on the conformity assessment regime](https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act) on 11 December 2026: guidance, no new date and no new
+  obligation. Where third-party assessment is mandatory, a missing notified body creates no exemption and, by itself, no
+  fallback to internal control. New on the page: the modules of Annex VIII, the open-source derogation
+  (Art. 32(5)), Art. 35(2) and two checklist items. **Corrected:** the Class I condition also counts common
+  specifications and requires certification schemes at assurance level at least 'substantial' (Art. 32(2)); for
+  critical products the provision is Art. 32(4).
+- **[Glossary](glossary.md)** — **corrected:** the hover definitions of "Annex III" and "Conformity
+  assessment" described the EU AI Act only, also on the CRA page; they now name both acts.
+- **[DORA](reference_dora.md)** — BaFin's [supervisory communication 11/2026 (BA)](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)
+  of 7 December 2026 sets out what it expects of the entities it supervises in the move to post-quantum cryptography: a
+  management-approved roadmap by 30 June 2027, a complete cryptographic inventory and contractually secured plans of critical ICT
+  providers by the end of 2028, a risk assessment and migration plan by the end of 2029, priority migration by the end of 2030 and
+  the rest by the end of 2035 at the latest — expectations of one national supervisor, not DORA requirements. Also added:
+  Europol's report on prioritising post-quantum migration in financial services (21 January 2026).
+- **[GDPR](reference_gdpr.md)** — the General Court [dismissed Meta's action in T-8/24](https://infocuria.curia.europa.eu/tabs/redirect/juris/liste.jsf?num=T-8/24)
+  (9 December 2026) against the EDPB's urgent binding decision under Art. 66(2): Meta could not rely on Art. 6(1)(b) or (f)
+  for behavioural advertising, and the controller bears the burden of proving necessity. No appeal was listed on 14 December 2026;
+  the time limit is two months and ten days from notification.
+- **[Switzerland](reference_ch_ai_data_protection.md)** — the Federal Council opened consultation 2026/61 on 11 December 2026
+  (deadline 2 April 2027): a person who filed a complaint could request an appealable ruling from the EDÖB (draft DSG
+  Arts. 49(4) and 52(2bis)). A draft, not law.
+- **[UK](reference_uk_ai_white_paper.md)** — the CMA opened a Competition Act investigation (9 December 2026) into whether Meta
+  keeps rival AI agents off WhatsApp and is minded to impose interim measures; no finding of infringement. The Cyber Security
+  and Resilience (NIS) Bill is at Commons consideration of the Lords message (listed 14 December 2026), not yet an Act. NCSC blog
+  of 1 December 2026 on AI's offensive cyber capability added.
+- **[EU AI Act](reference_eu_ai_act.md)** — the AI Office's procured study *Evaluating AI Models for Harmful Manipulation*
+  (9 December 2026) added under soft law, labelled as a study, not guidance.
+- **[CSA Agentic Profile](reference_csa_agentic_profile.md)** — CSA's papers on the agentic control plane and on defining AI
+  agents (7 December 2026; read in full: the control plane's normative definition, the minimum evidence an Owner needs from a
+  provider of an agent consumed as a service, and a membership rule for what counts as an agent), AICM v1.1 (22 June 2026, 247 control objectives) and OWASP's GenAI Data Security
+  Best Practices v2.0 Part 4 on agentic and tool/MCP data security (11 December 2026).
+- **First read of the new watch targets** (BaFin, Europol, ANSSI, BSI; each read back to 16 June 2026): on the
+  [GDPR page](reference_gdpr.md), [PANAME](https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/), an open-source
+  library of CNIL, Inria, PEReN and ANSSI for testing whether an AI model memorises personal data, linked to the extraction tests
+  EDPB Opinion 28/2024 expects, and Europol's report *Harvest now, decrypt later* (7 October 2026); on the [DORA page](reference_dora.md),
+  BaFin's non-binding DORA implementation notes (2024, amended 2025; the BAIT are repealed in full at the end of 2026) and Europol's
+  report on quantum computing and cryptocurrencies;
+  on the [NIST ITL page](reference_nist_itl_landscape.md), Germany's national post-quantum guideline (high-risk use cases by the end
+  of 2030), the BSI's AI audit catalogue A5 (community draft v0.9) and the G7 Cybersecurity Working Group's call to action on
+  post-quantum cryptography; on the [CRA page](reference_eu_cra.md), the national CRA authorities in Germany and France; on the
+  [CSA page](reference_csa_agentic_profile.md), the BSI's paper on agentic offensive frameworks. Followed up the same day: the German
+  CRA implementing act was promulgated on 25 November 2026 (BGBl. 2026 I Nr. 355; most of it applies from 11 December 2027); on the
+  CSA page, ANSSI's *Securing an agentic AI system* (30 October 2026) and the INESIA report *Evaluating AI in cybersecurity*
+  (7 December 2026); on the CRA, CSA and NIST ITL pages, the BSI's situation report 2026 (read in full). From the first read
+  of ANSSI's guide catalogue: ANSSI's security recommendations for RAG systems on the CSA page and its post-quantum IPsec guide
+  (hybrid key exchange with ML-KEM mandatory) on the NIST ITL page. Also on the NIST ITL page: AISI Deutschland, Germany's AI Safety
+  and Security Institute (working since 31 August 2026; no regulatory role), the G7 cyber agencies' minimum elements for an AI bill
+  of materials (12 May 2026, guidance) and the BSI's 2030 date for quantum-safe VS-NfD products.
+- **Post-quantum cryptography** — on the [CRA page](reference_eu_cra.md), ENISA's news item of 7 December 2026 (crypto agility,
+  hybridisation, cryptographic bills of materials); on the [NIST ITL page](reference_nist_itl_landscape.md), the ANSSI opinion
+  (4 December 2026: sensitive systems migrated by the end of 2030; quantum threat in qualification requirements from 2027 and
+  2028), the BSI press release (3 December 2026) and the G7 Cybersecurity Working Group chair statement (3 December 2026).
+- **Documents earlier read only in part, now read in full** — on the [NIST AI RMF page](reference_nist_ai_rmf.md), the drafts
+  SP 2400-102e2026 (agentic attack identifiers; "assume a breach") and SP 2400-801 and the workshop report IR 8621 (a possible split of
+  SP 800-61 into a cybersecurity part and a misuse-and-malfunction part); on the [DORA page](reference_dora.md), BaFin's implementation
+  notes on Art. 16 DORA (21 August 2025: further German institutions apply DORA from 1 January 2027) and the EU post-quantum roadmap;
+  on the [CRA page](reference_eu_cra.md), the roadmap (software updates as a high-risk example; cryptographic bills of materials) and the
+  ECCG Agreed Cryptographic Mechanisms 3.0; on the [EU AI Act page](reference_eu_ai_act.md), the draft guidelines on the new prohibitions
+  (foreseeability, red-teaming, the interplay with the DSA); on the [Switzerland page](reference_ch_ai_data_protection.md), BAKOM's report on
+  sectoral measures and its guide for an AI code; on the [UK page](reference_uk_ai_white_paper.md), the ICO guidance chapters on lawfulness
+  and safeguards, the AI Champions' summaries, the ICO report on foundation model developers and Ofcom's discussion paper on AI in
+  telecoms; on the [GDPR page](reference_gdpr.md), the DSK orientation aid on hospital information systems, the EDPB letter of
+  12 November 2026, Guidelines 04/2026 and the judgment in T-8/24 (Art. 66(2): an urgent binding decision is binding on all supervisory
+  authorities concerned, and its territorial scope is not limited to the requesting authority's territory); on the [CSA page](reference_csa_agentic_profile.md), the AI maturity paper and
+  the ARTEX paper; on the NIST AI RMF page also the draft SP 800-239; on the DORA page also the EBA Risk Assessment Report of
+  November 2026 (post-quantum migration plans of banks).
+- **Germany implements the AI Act** — on the [EU AI Act page](reference_eu_ai_act.md), the German implementing act (KI-MIG,
+  in force 29 July 2026): the Federal Network Agency as default market surveillance authority, BaFin for AI systems in regulated
+  financial activities, national fines of up to EUR 50,000 for certain breaches; on the [DORA page](reference_dora.md), the duty under section 10(2) KI-MIG for BaFin to draw
+  up its own specifications, in agreement with the Federal Network Agency and the CRA market surveillance authority, for testing
+  the cybersecurity of high-risk AI systems and the G7 Cyber Expert Group's exercise of May 2026.
+- **Watched sources** — the Treaty Office's monthly overview is now a watch target for CETS 225. New watch targets:
+  BaFin's list of supervisory communications and Europol's newsroom for DORA, ANSSI's news list and
+  BSI's press feed for the NIST ITL page, ANSSI's guide catalogue on MesServicesCyber for the CSA page, BaFin's news items for DORA,
+  BaFin's page on AI market surveillance for the EU AI Act page and the AISI Deutschland page for the NIST ITL page; bafin.de,
+  cyber.gouv.fr, messervices.cyber.gouv.fr, europol.europa.eu and bsi.bund.de added to the source-domain allowlist.
+
+---
+
 ## 2026-12-11 — NIST: draft SI RMF 2.0, the successor to AI RMF 1.0; COSIS control overlays in draft; Privacy Framework 1.1; tighter post-quantum timeline announced
 
 **`substantive`** for the NIST AI RMF and NIST ITL pages (both re-observed 2026-12-11) and, as additions

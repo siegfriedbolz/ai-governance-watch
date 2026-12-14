@@ -14,9 +14,10 @@ normative definitions). Each links back to the standard that uses it.
 - **AIMS (AI Management System)** — the organisation-wide framework that [ISO/IEC 42001](reference_iso_42001.md) certifies.
 - **AI-SBOM** — an "AI bill of materials": the inventory of models, datasets and components an AI system is built from.
 - **Annex III (EU AI Act)** — the list of use cases that make a system *high-risk*. See [EU AI Act](reference_eu_ai_act.md).
+- **Annex III (Cyber Resilience Act)** — the list of *important* products with digital elements (Class I and II), which face stricter conformity-assessment routes. See [EU Cyber Resilience Act](reference_eu_cra.md).
 - **CETS 225** — the Council of Europe Framework Convention on AI (2024), the first binding international AI treaty; binds states, not companies, and is not yet in force. See [Council of Europe AI Convention](reference_coe_ai_convention.md).
 - **CRA (Cyber Resilience Act)** — Regulation (EU) 2024/2847, the EU's product-cybersecurity law for hardware and software with digital elements; vulnerability and incident reporting since 11 Sep 2026, full application 11 Dec 2027. See [EU Cyber Resilience Act](reference_eu_cra.md).
-- **Conformity assessment** — the check (internal or by a notified body) that a high-risk system meets the EU AI Act before it goes to market.
+- **Conformity assessment** — the check (internal or by a notified body) that a product meets its EU rules before it goes to market: a high-risk AI system under the EU AI Act, a product with digital elements under the Cyber Resilience Act.
 - **Cyber uplift** — how much an AI model increases an attacker's capability. See [Berkeley CLTC](reference_berkeley_cltc.md).
 - **DPIA (Data Protection Impact Assessment)** — the written risk assessment the GDPR requires before processing likely to result in a high risk (Art. 35); in German *Datenschutz-Folgenabschätzung* (DSFA). Often due when AI is used on personal data, and designed to be joined with the FRIA. See [GDPR](reference_gdpr.md).
 - **FRIA** — Fundamental Rights Impact Assessment, required of certain deployers of high-risk systems (EU AI Act, Art. 27).
