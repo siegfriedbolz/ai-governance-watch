@@ -96,7 +96,8 @@ pages were not touched
   November 2026 (post-quantum migration plans of banks).
 - **Germany implements the AI Act** — on the [EU AI Act page](reference_eu_ai_act.md), the German implementing act (KI-MIG,
   in force 29 July 2026): the Federal Network Agency as default market surveillance authority, BaFin for AI systems in regulated
-  financial activities, national fines of up to EUR 50,000 for certain breaches; on the [DORA page](reference_dora.md), the duty under section 10(2) KI-MIG for BaFin to draw
+  financial activities, national fines of up to EUR 50,000 for certain breaches; a check of the Federal Law Gazette on
+  14 December 2026 found no amendment of the KI-MIG and no ordinance on AI regulatory sandboxes under its section 13(4); on the [DORA page](reference_dora.md), the duty under section 10(2) KI-MIG for BaFin to draw
   up its own specifications, in agreement with the Federal Network Agency and the CRA market surveillance authority, for testing
   the cybersecurity of high-risk AI systems and the G7 Cyber Expert Group's exercise of May 2026.
 - **Watched sources** — the Treaty Office's monthly overview is now a watch target for CETS 225. New watch targets:
