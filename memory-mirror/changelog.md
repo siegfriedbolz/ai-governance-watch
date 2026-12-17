@@ -16,6 +16,22 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-17 — DORA: second annual designation of critical ICT third-party providers
+
+**`substantive`** for the DORA page, as an addition without re-observation; no other page was touched
+
+- **[DORA](reference_dora.md)** — on 16 December 2026 EBA, EIOPA and ESMA published their annual list of critical ICT
+  third-party providers ([press release](https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation)),
+  the second annual designation: 19 providers, with the EBA named as Lead Overseer. According to the press release,
+  Oracle EMEA Holdings Limited and Digital Realty Trust are designated from 2027 in place of Oracle Nederland BV and
+  InterXion HeadQuarters B.V., each a company of the same group; the other 17 names are those of the 2025 list apart
+  from spelling. A designation, not a change to the Regulation — neither the press release nor the list sets a date or an
+  obligation for financial entities. New on the page: Art. 31(3), (5) and (12) — the group view, the provider's duty to
+  notify the financial entities it serves, and the condition for using a designated provider established in a third
+  country.
+
+---
+
 ## 2026-12-14 — CETS 225: third ratification (Albania); CRA: FAQ on conformity assessment; DORA: BaFin dates for the post-quantum transition; EU AI Act: German implementing act; GDPR: General Court in T-8/24 and the PANAME privacy-audit tool; Switzerland: consultation on DSG remedies
 
 **`substantive`** for the CETS 225, CRA, DORA, EU AI Act, GDPR, UK and Switzerland pages, **`editorial`** for the CSA,
