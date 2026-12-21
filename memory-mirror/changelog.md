@@ -16,6 +16,36 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-21 — Post-quantum: ANSSI recommends larger classical keys as a transitional precaution; CSA: shared responsibility model and reference architecture for AI agents
+
+**`substantive`** for the NIST ITL page, **`editorial`** for the CSA and DORA pages — all three as additions without
+re-observation; no other page was touched
+
+- **[NIST ITL landscape](reference_nist_itl_landscape.md)** — on 18 December 2026 the French agency ANSSI published an
+  [opinion on elliptic curves and the post-quantum transition](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/):
+  as a precaution it recommends parameter sizes of at least 384 bits for elliptic curves and at least 3072 bits for RSA, to be
+  applied transitionally where that can be done faster than the post-quantum transition, and hybrid post-quantum key exchange
+  as soon as possible. A recommendation, not law, and the opinion sets no date for it; it speaks of uncertainties about the
+  security levels of traditional asymmetric problems and does not say that a key size has been broken. From its reference
+  list: the Chrome Security Team’s [post of 3 December 2026](https://blog.google/security/keeping-https-connections-safe-in-chrome/) —
+  as of 15 March 2027 Chrome intends to stop trusting CA keys using ECDSA P-256 in certificate chains that lead to a root in
+  the Chrome Root Store; per the [Chrome Root Program’s announcement](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o)
+  this is expected in Chrome 164 and higher and at this time concerns CA certificates only. New on the page: the opinion with its annex on TLS, OpenSSH, IPsec and WireGuard; one checklist item
+  extended, one added.
+- **[CSA Agentic Profile](reference_csa_agentic_profile.md)** — CSA released two further papers of its AI agent series on
+  14 December 2026, both read in full: the [Agent Shared Security and Safety Responsibility Model (Agent 3SRM)](https://cloudsecurityalliance.org/artifacts/agent-shared-security-and-safety-responsibility-model-agent-3srm)
+  — a Tool Provider designation beside the five AICM supply-chain roles, non-delegable accountability of the Agent Owner for
+  authorizing, scoping and overseeing the deployment, and five questions per control: who sets the requirement, who implements
+  or operates the control, who supplies the evidence, who accepts the result and who remedies a failure — and
+  [AI Agents: Architecture and Control Plane](https://cloudsecurityalliance.org/artifacts/ai-agents-architecture-and-control-plane), the ten-layer
+  reference architecture by which Part 3 allocates responsibility and in which Part 2 places the control plane that Part 7
+  defines. By their own statement Part 3’s allocation and Part 2’s architecture are proposals. One checklist item added.
+- **[DORA](reference_dora.md)** — a cross-reference at Art. 6(4) of the RTS on ICT risk management (Delegated Regulation (EU)
+  2024/1774) to the ANSSI opinion and the Chrome date. Neither text mentions DORA; reading them with Art. 6(4) is our reading.
+  No change to the Regulation or to an ESA text.
+
+---
+
 ## 2026-12-17 — DORA: second annual designation of critical ICT third-party providers
 
 **`substantive`** for the DORA page, as an addition without re-observation; no other page was touched
