@@ -16,6 +16,24 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-23 — DORA: Board of Appeal confirms that integrated data-centre and colocation services are ICT services
+
+**`substantive`** for the DORA page, as an addition without re-observation; no other page was touched
+
+- **[DORA](reference_dora.md)** — the Joint Board of Appeal of EBA, EIOPA and ESMA dismissed the appeal of InterXion HeadQuarters B.V.
+  against its designation of 11 November 2025 as a critical ICT third-party service provider
+  ([decision BoA-D-2026-3](https://www.esma.europa.eu/sites/default/files/2026-12/BoA-D-2026-3_Decision_InterXion_HeadQuarters_appeal_DORA.pdf),
+  dated 30 November 2026, published 22 December 2026; 142 pages, read in full). The Board holds that the company’s integrated
+  data-centre and colocation services are ICT services within Art. 3(21) DORA — the service is assessed as a whole, not element by
+  element — while a physical service that is important to an ICT system is not, without more, an ICT service. The registers of
+  information are the primary and mandatory source for the criticality assessment, without being legally conclusive. Which
+  denominator the quantitative sub-criteria require is left unresolved. A decision in one case, without prejudice to the EU Courts;
+  it changes neither the Regulation nor the list of designated providers. New on the page: an anchor for the decision and an
+  extended checklist item on the register of information. Watched source list: the
+  [Board of Appeal’s page](https://www.esma.europa.eu/about-esma/governance-structure/board-appeal) is a new watch target for DORA.
+
+---
+
 ## 2026-12-21 — Post-quantum: ANSSI recommends larger classical keys as a transitional precaution; CSA: shared responsibility model and reference architecture for AI agents
 
 **`substantive`** for the NIST ITL page, **`editorial`** for the CSA and DORA pages — all three as additions without

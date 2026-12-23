@@ -325,6 +325,11 @@ sources:
         adapter: html_extraction
         kind: news_feed
         note: "ESMA news — the second publication channel of the Joint Committee; joint statements and oversight publications appear here with the JC number."
+      - url: "https://www.esma.europa.eu/about-esma/governance-structure/board-appeal"
+        adapter: html_extraction
+        kind: news_feed
+        note: "Joint Board of Appeal of the ESAs — the list of its decisions (BoA-D-…); an appeal against a DORA designation decision is decided here (first case: BoA-D-2026-3, InterXion HeadQuarters B.V.)."
+        watch_hint: "The list shows the date of publication, which can lie weeks after the date on the decision (BoA-D-2026-3: dated 2026-11-30, listed 2026-12-22). The page lists the Board’s decisions in appeals against any of the three authorities, whatever their subject — read each new entry, not only those with DORA in the title."
       - url: "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en"
         adapter: html_extraction
         kind: landing_page
