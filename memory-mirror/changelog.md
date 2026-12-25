@@ -16,6 +16,20 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-25 — NIST Privacy Framework 1.1: what changed in the Core since 1.0
+
+**`substantive`** for the NIST ITL page, as an addition without re-observation; no other page was touched
+
+- **[NIST ITL landscape](reference_nist_itl_landscape.md)** — [Privacy Framework 1.1](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf)
+  (CSWP 40, final, 2026-12-08; on the page since 11 December) is now read in full, with its web appendices,
+  use guide and roadmap, and its Core is compared with version 1.0. The 1.0 subcategory on evaluating data
+  analytic inputs and outputs for bias (ID.RA-P2) is withdrawn to keep the Core technology-neutral. Some
+  identifiers carry a different outcome than in 1.0, so a mapping cannot be carried over by identifier alone.
+  On 25 December 2026 the GDPR and ISO/IEC 27701 crosswalks, contributed by third parties, were listed on
+  NIST’s page for version 1.0; the crosswalk of 1.1 to CSF 2.0 is announced for early 2027. New checklist item.
+
+---
+
 ## 2026-12-23 — DORA: Board of Appeal confirms that integrated data-centre and colocation services are ICT services
 
 **`substantive`** for the DORA page, as an addition without re-observation; no other page was touched
