@@ -16,6 +16,109 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-28 — DORA: EBA Guidelines on non-ICT services, register of information, NIS 2 and payment services; GDPR: AI training, smart glasses and Reg. (EU) 2025/2518; EU AI Act: Art. 77, dated mandates and Art. 5
+
+**`substantive`** corrections and additions to the [DORA](reference_dora.md#audit-relevant-anchors), [GDPR](reference_gdpr.md#guidance-and-case-law-edpb-and-cjeu) and [EU AI Act](reference_eu_ai_act.md#audit-relevant-anchors) pages,
+and additions to the CRA, UK and Council of Europe pages, all without re-observation. Where a state is given with a date, it was read on that day.
+
+**DORA — corrected.** The [EBA Guidelines (EBA/GL/2026/09)](https://www.eba.europa.eu/sites/default/files/2026-09/dc9ccbb3-79b9-493d-b693-c21adeffbcc9/Final%20report%20on%20GL%20on%20third-party%20risk%20management.pdf)
+cover non-ICT services. The recommendation to take a holistic approach to ICT and non-ICT risks does not extend them to ICT services covered by DORA. The page now explains whom the Guidelines address,
+how to assess mixed services, when to document ICT subcontractors and exit strategies, and why combining the registers is optional. For arrangements supporting critical or important functions,
+financial entities should inform their competent authority if review and documentation remain incomplete two years after the Guidelines start to apply. As of 27 December 2026, the
+[EBA register](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-third-party-risk-management?version=2026#activity-versions)
+listed them as final and awaiting translation, with no application date yet specified. The page also corrects its shorthand on threat-led penetration testing: the test is required at least every 3 years,
+unless the authority requests a lower or higher frequency, of the financial entities that their competent authority identifies (Art. 26(1) and (8) DORA), not of “significant entities”; the [glossary](glossary.md) entry and the tooltips on TLPT follow.
+The checklist items on exit strategies and ICT concentration risk now follow Arts. 28(4)(c), 28(8) and 29(1).
+
+**DORA — register of information and NIS 2.** Three new anchors. The first covers the register of information: Art. 28(3) DORA, the standard templates of
+[Implementing Regulation (EU) 2024/2956](https://data.europa.eu/eli/reg_impl/2024/2956/oj) with the [corrigendum of 19 September 2025](https://data.europa.eu/eli/reg_impl/2024/2956/corrigendum/2025-09-19/oj),
+and the annual reporting of the registers to the ESAs under Decision ESA 2024 22 — by 31 March, with the reference date of 31 December of the preceding year. It also names the technical package: on 27 December 2026 the EBA’s
+[Reporting Time Traveller](https://www.eba.europa.eu/reporting-time-traveller/reporting-by-name?name=5561) listed the DORA module of reporting framework release 4.0 as current. The
+[page of release 4.2](https://www.eba.europa.eu/risk-and-data-analysis/reporting-frameworks/reporting-framework-42) had announced a DORA version for release 4.3; the release notes of
+[release 4.3](https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-43) and [release 4.4](https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-4.4) name no DORA module among the modules of those releases.
+The DPM database of the draft release 4.4.1 holds a DORA version from release 4.2 with the first reference date 31 March 2026, which the page of release 4.2 says will not be applied. According to Germany’s
+[BaFin](https://www.bafin.de/DE/unternehmen-maerkte/aufsicht/alle-unternehmen/it-cybersicherheit/register-anzeigepflichten/register-anzeigepflichten_node.html), no taxonomy changes are planned for the 2027 submission cycle; Luxembourg’s
+[CSSF](https://www.cssf.lu/fr/2026/12/dora-delai-de-soumission-du-registre-dinformation-portail-edesk-ouvert-a-partir-du-18-janvier-2027/) says that the ESAs’ validation checks have not changed.
+The second anchor sets out the relationship to the [NIS 2 Directive](https://data.europa.eu/eli/dir/2022/2555/oj): for financial entities DORA is the sector-specific act under Art. 4 of the Directive, while an ICT provider can itself be
+an essential or important entity under it. The third covers that provider side: [Implementing Regulation (EU) 2024/2690](https://data.europa.eu/eli/reg_impl/2024/2690/oj) sets the risk-management requirements of Art. 21(2) of the Directive
+and the criteria for significant incidents for cloud, data-centre and managed service providers, among others — including a supply chain security policy, a registry of direct suppliers and a cryptographic agility approach, where appropriate.
+Also new: the information flows between the DORA and NIS 2 authorities (Art. 19 DORA, Art. 13(5) of the Directive) and the review of the Directive due by 17 October 2027 (Art. 40).
+
+**DORA — dated mandates and their outcomes.** The page now lists the provisions of DORA that set a date: the regulatory technical standards on subcontracting ([Delegated Regulation (EU) 2025/532](https://data.europa.eu/eli/reg_del/2025/532/oj)),
+with the article of the ESAs’ draft on the chain of subcontractors that is not in the adopted text because the Commission considered it outside the mandate of Art. 30(5); the ESAs’ Joint Guidelines on estimating the aggregated annual costs and losses
+of major ICT-related incidents (JC/GL/2024/34) and on oversight cooperation (JC/GL/2024/36); the ESAs’ report of 17 January 2025 on a single EU Hub for incident reports (Art. 21); the Commission’s report COM(2023) 365, whose section 3.2 answers
+Art. 58(2) on payment systems and finds their inclusion premature at this stage; and the review clause of Art. 58 (Commission review by 17 January 2028; on statutory auditors and audit firms, Art. 58(3), the Commission’s letter of 9 January 2026
+defers the question to the review of DORA scheduled for 2028). The recurring duties of the ESAs without a calendar date are listed too (Arts. 22(2), 31(9), 32(9) and 44(2)). Two checklist items were added.
+
+**DORA — payment services package and AI.** The European Parliament approved the Council’s positions at first reading (adopted on 29 October 2026) on 15 December 2026 without amendments, so the Payment Services Regulation and Directive are adopted;
+neither was in the Official Journal on 28 December 2026. DORA is not among the acts they amend. Under each, the Commission shall submit a report on its scope, with regard in particular to payment systems, payment schemes and technical service providers,
+by three years from its entry into force. A new anchor covers the [Directive](https://publications.europa.eu/resource/cellar/a88cc6dd-d982-11f1-8501-01aa75ed71a1.0006.03/DOC_1), read in the wording of the Council’s position:
+Member States shall ensure that an applicant payment institution describes, with reference to DORA, its arrangements for the use of ICT services, its incident reporting and its ICT business continuity,
+and shall require institutions that are already authorised to submit the information needed to assess these points by 27 months from the Directive’s entry into force, with a derogation where the
+competent authorities have evidence of compliance. The page also adds the [European Parliament’s resolution of 25 November 2025 on AI in the financial sector](https://eur-lex.europa.eu/eli/C/2026/1701/oj/eng) — not law —, which requests an assessment of whether
+DORA’s exit strategies can be applied to AI models hosted by third-party providers, and incident figures from the EBA’s
+[Risk Assessment Report of November 2026](https://www.eba.europa.eu/sites/default/files/2026-11/828f300c-6a34-45c0-bbad-82ea626bf8fa/Risk%20Assessment%20Report%20-%20Autumn%202026_0.pdf): nearly 5 500 major ICT-related incidents from financial entities
+reported to the EBA between January 2025 and the end of September 2026, over 4 000 of them by banks.
+
+**GDPR — AI training with public posts.** Two German judgments on Meta’s use of public Facebook and Instagram posts for AI training, both given in interim proceedings and neither a ruling in main proceedings. The
+[Higher Regional Court of Cologne](https://nrwe.justiz.nrw.de/olgs/koeln/j2025/15_UKl_2_25_Urteil_20250523.html) (15 UKl 2/25, 23 May 2025) rejected a consumer association’s application to stop the training. On a summary examination it could not find that
+legitimate interest under Art. 6(1)(f) fails to justify the processing; users had to expect the use only for data posted from 26 June 2024. For third parties’ special-category data it assumes, subject to a reference to the CJEU, that the prohibition of Art. 9
+first has to be activated by a request of the person concerned. The [Higher Regional Court of Schleswig-Holstein](https://www.gesetze-rechtsprechung.sh.juris.de/perma?d=NJRE001616802) (6 UKl 3/25, 12 August 2025) rejected a similar application for lack of urgency
+and left the merits open, but says that processing such data is in principle prohibited and cannot be the subject of a balancing. Our reading for an audit: the Cologne judgment is an argument for legitimate interest, not a clearance.
+The page also adds the CJEU’s judgment in [C-492/23 *Russmedia*](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0492) of 2 December 2025, which is not about AI: the operator of an online marketplace that publishes its users’ advertisements
+for its own commercial purposes can be a controller of the personal data in them and, where it has to expect special-category data, must identify such advertisements before publication. How far that carries over to training data is not decided.
+
+**GDPR — smart glasses with AI features.** The [EDPB’s Statement 01/2026](https://www.edpb.europa.eu/system/files/2026-11/20261013_edpb_012026_statement_smart-glasses_en.pdf) of 13 October 2026 — preliminary reflections, not guidelines — says that the fair balance
+required for legitimate interest would be particularly difficult to demonstrate for AI training, which bystanders would not expect. Two interim judgments of the District Court of Amsterdam of 24 December 2026
+([12601](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601), [12602](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)) prohibit Meta Ireland from processing recordings of people living in the Netherlands made with its glasses,
+AI training included, for as long as it has no valid legal basis: Meta had not explained its purposes and legal basis in the proceedings.
+
+**GDPR — review reports and cross-border procedure.** The page now covers [Art. 97](reference_gdpr.md#audit-relevant-anchors): the Commission’s evaluation reports of 24 June 2020 ([COM(2020) 264](https://publications.europa.eu/resource/cellar/ccb3dc23-b6d5-11ea-bb7a-01aa75ed71a1.0001.03/DOC_1))
+and 25 July 2024 ([COM(2024) 357](https://publications.europa.eu/resource/cellar/91844ce9-4a5f-11ef-acbc-01aa75ed71a1.0020.03/DOC_1)), what they say on AI, anonymisation, legitimate interest and Art. 22, and the next report, which the second one places in 2028.
+A new anchor sets out [Regulation (EU) 2025/2518](https://publications.europa.eu/resource/cellar/96d99c7a-d704-11f0-8da2-01aa75ed71a1.0006.03/DOC_1), which lays down additional procedural rules for enforcing the GDPR in cross-border cases, applies from 2 April 2027 and does not amend the GDPR:
+what makes a complaint admissible, early resolution, the time limits for the lead supervisory authority (a draft decision within 15 months, extendable once by no longer than 12 months on an exceptional basis), the preliminary findings and the three to six weeks to answer them,
+access to the file and confidentiality claims. The scope note of the page names these procedural rules, and one checklist item was added.
+
+**GDPR — supervisory practice.** An enforcement example on Art. 22: a fine of EUR 492,000 that the EDPB Annual Report 2025 lists for the Hamburg supervisory authority, for automated rejections of credit card applications that the company did not adequately explain. According to the authority’s
+[news item of 30 September 2025](https://datenschutz-hamburg.de/news/zwischenbilanz-2025-hmbbfdi-verhaengt-bussgelder-von-insgesamt-775000-euro) and its
+[activity report for 2025](https://datenschutz-hamburg.de/fileadmin/user_upload/HmbBfDI/Datenschutz/Taetigkeitsberichte_Datenschutz/Taetigkeitsberichte_PDF/34._Taetigkeitsbericht-Datenschutz_2025.pdf), the company had not sufficiently fulfilled the information and access
+obligations for automated decisions in several cases; its cooperation was taken into account as considerably mitigating. From the same report, a new entry under *Germany* gives the authority’s own account of AI in its supervisory practice — among other things its audit of an LLM system
+used in the city’s administration, its reservations about consent for LLM-based meeting minutes among employees, and its expectation of a DPIA in most cases before AI is used in education and as a general rule before AI telephone assistants are used in medical practices —
+and its fine statistics for 2025 (19 fines, EUR 776,571 in total). It is one authority’s account, not guidance.
+
+**EU AI Act — Art. 77.** The page now covers the authorities protecting fundamental rights that each Member State had to list by 2 November 2024, the Commission’s
+[consolidated list](https://digital-strategy.ec.europa.eu/en/policies/fundamental-rights-protection-authorities-ai-act) — entries for all 27 Member States when read on 27 December 2026 — and their powers as amended by the Digital Omnibus (Reg. (EU) 2026/1744):
+requests for information and documentation go to the market surveillance authority, which shall grant access subject to the conditions of that article. One checklist item was added.
+
+**EU AI Act — dated mandates and their outcomes.** The General-Purpose AI Code of Practice of 10 July 2025 (Art. 56(9)); the Commission’s
+[draft guidance and reporting template on serious incidents](https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks) of 26 September 2025 (Art. 73(7)) — a draft, with no final guidance found in the places named on the page; the Commission’s
+[list of single points of contact](https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act) for market surveillance (Art. 70(2)), which on 27 December 2026 named one for 24 Member States and none for Austria, Belgium and Croatia;
+the classification guidelines of Art. 6(5), still a draft; and the post-market monitoring plan, for which Art. 72(3) since the Digital Omnibus requires guidance with a template by 2 September 2027 (before: an implementing act by 2 February 2026). The dates still to come under Arts. 2(13), 96(1)(g) and 112
+and the recurring reporting duties of Arts. 5, 57, 74 and 99 are listed with them. No annual report of the Commission on real-time remote biometric identification (Art. 5(7)) was found in the places named on the page, and no annual report of an AI regulatory sandbox (Art. 57(16)) on the sites of the
+national authorities it names; the authorities of the other Member States were not checked. Of the sandboxes found running, the Danish one (established in the autumn of 2023, according to the foreword of one of its exit reports) and Luxembourg’s Sandkëscht (launched on 21 May 2024) have existed for more than a year;
+both were set up before 2 August 2026. Spain’s pilot under Royal Decree 817/2023 has ended and left a results report (September 2026); the Bundesnetzagentur’s page speaks of the planned establishment of the German sandbox in spring 2027.
+
+**EU AI Act — prohibited practices (Art. 5).** The Commission’s [guidelines on prohibited AI practices](https://ec.europa.eu/newsroom/dae/redirection/document/112367) (C(2025) 5052 final) are now read in full; their [entry](reference_eu_ai_act.md#guidance-codes-of-practice-soft-law) says which of their dates the Digital Omnibus has overtaken.
+Also read in full are three [expert studies on Art. 5](https://digital-strategy.ec.europa.eu/en/library/three-studies-various-aspects-article-5-ai-act) that external authors wrote for the Commission (library, 8 May 2026); they are neither guidance nor a Commission position, and two of them show that they are older than their publication.
+A new entry names five points on which guidelines and studies do not say the same, among them emotion inference from text, the terrorist-threat exception and the fundamental rights impact assessment.
+
+**CRA.** The [timeline](reference_eu_cra.md#application-timeline-as-it-stands) gained two dates from the Regulation: 11 June 2028, until which EU type-examination certificates and approval decisions on cybersecurity requirements issued under other Union harmonisation legislation remain valid (Art. 69(1)),
+and 11 December 2030, the date by which the Commission shall submit its first report on the evaluation and review of the Regulation (Art. 70(1)). For Art. 35(2) — Member States shall strive to ensure a sufficient number of notified bodies by 11 December 2026 — the page gives the state of the Commission’s
+[NANDO database](https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies/notified-body-list?filter=legislationId:167953,notificationStatusId:1) on 27 December 2026: no notified body with an active notification under the Regulation. The recurring duties of Arts. 9(2) and 52(13) are listed.
+The CRA and EU AI Act pages also name three relative deadlines as our reckoning: the Commission’s reports on the delegation of power (AI Act Art. 97(2), CRA Art. 61(2)) and ENISA’s first technical report (CRA Art. 17(3)).
+
+**United Kingdom.** The [UK page](reference_uk_ai_white_paper.md#recent-changes-rolling-last-5) records the CMA’s interim measures directions of 14 December 2026 against Meta: rival AI assistants and agents must be allowed to deliver messages on WhatsApp to UK users on terms no less favourable than those of 8 December 2026.
+The Cyber Security and Resilience (NIS) Bill awaits Royal Assent; Lords amendment 107B requires a statement to Parliament on essential activities within 12 months of the Act being passed, in place of a wider review that named frontier AI. Both compliance dates of the CMA’s conduct requirements on Google’s
+general search have passed, while the CMA’s pages showed no entry after 4 August 2026 on 27 December 2026; Google’s first compliance reports are due on 3 January 2027 (publisher requirement) and 17 January 2027 (fair ranking requirement).
+
+**Council of Europe.** The [treaty chart](reference_coe_ai_convention.md#recent-changes-rolling-last-5), read with status as of 28 December 2026, shows three ratifications of CETS 225 and no entry-into-force date.
+
+**Watched sources.** New for DORA: the EBA pages on the Guidelines, on the reporting of the registers and on the reporting frameworks, the EUR-Lex view of the NIS 2 Directive and the European Commission’s page on cyber resilience in finance.
+New for the EU AI Act: the Commission’s pages on the authorities protecting fundamental rights, on market surveillance authorities and on its AI Act guidelines, and the sandbox entries on the [AI Act Single Information Platform](https://ai-act-service-desk.ec.europa.eu/en/national-resources?sip_local_contact_category_target_id=59).
+New for the GDPR: the text of Regulation (EU) 2025/2518.
+
+---
+
 ## 2026-12-25 — NIST Privacy Framework 1.1: what changed in the Core since 1.0
 
 **`substantive`** for the NIST ITL page, as an addition without re-observation; no other page was touched
@@ -643,7 +746,9 @@ the CETS 225 treaty chart were fully re-observed and carry `last_observed_at`
   final **Guidelines on third-party risk management** (2026-09-18, aligned with
   DORA, ICT and non-ICT arrangements for critical or important functions,
   two-year transition) as the governance layer around DORA's ICT third-party
-  rules.
+  rules. *Corrected on 28 December 2026: the Guidelines cover non-ICT services
+  and exclude ICT services covered by DORA — see the
+  [entry of that day](changelog.md#2026-12-28-dora-eba-guidelines-on-non-ict-services-register-of-information-nis-2-and-payment-services-gdpr-ai-training-smart-glasses-and-reg-eu-20252518-eu-ai-act-art-77-dated-mandates-and-art-5).*
 - **[Berkeley CLTC](reference_berkeley_cltc.md)** — new AI Security Initiative
   report *Closing Gaps Across the Ecosystem* (2026-09-15) on AI-powered
   nonconsensual intimate images and CSAM, with a four-layer ecosystem model and

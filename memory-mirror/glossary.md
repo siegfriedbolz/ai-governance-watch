@@ -41,5 +41,5 @@ normative definitions). Each links back to the standard that uses it.
 - **Special categories of personal data** — the data the GDPR forbids processing unless a listed exception applies (Art. 9): health, genetic and biometric data, among others. See [GDPR](reference_gdpr.md).
 - **Statement of Applicability (SoA)** — the documented list of which controls an organisation applies, and why (ISO/IEC 42001).
 - **Three Lines of Defence** — a governance model: the business owns risk (1st line), risk & compliance oversee it (2nd), internal audit assures it (3rd).
-- **TLPT (Threat-Led Penetration Testing)** — advanced, intelligence-led resilience testing required of significant entities under [DORA](reference_dora.md).
+- **TLPT (Threat-Led Penetration Testing)** — advanced, intelligence-led resilience testing that [DORA](reference_dora.md) requires, at least every 3 years unless the authority requests another frequency, of the financial entities that their competent authority identifies (Art. 26).
 - **Trustworthy AI** — NIST's set of characteristics: valid & reliable, safe, secure & resilient, accountable & transparent, explainable & interpretable, privacy-enhanced, and fair (with harmful bias managed).
