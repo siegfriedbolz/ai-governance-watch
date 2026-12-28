@@ -9,8 +9,10 @@
   Design rules:
     * Every value comes from page front matter or mkdocs.yml — nothing is
       hardcoded per page, so a new page inherits the full metadata set.
-    * `dateModified` is the page's own `last_observed_at` (the observation date
-      an audit citation refers to), NOT the git commit date.
+    * `dateModified` is the date the page's content last changed (git commit
+      date of the file; on the home page, of the changelog). The observation
+      date an audit citation refers to is a separate value: `last_observed_at`,
+      emitted as `last-observed` and as `lastReviewed`.
     * `datePublished` is the EARLIEST timestamp in `provenance_chain`; that list
       is not sorted in the source files, so it is sorted here.
     * `about` describes the instrument the page covers (front matter
@@ -30,23 +32,27 @@
   {%- set page_keywords = page.meta.keywords if page and page.meta and page.meta.keywords else "AI governance, AI risk auditor, AI compliance, EU AI Act, NIST AI RMF, ISO/IEC 42001, ISO/IEC 23894, DORA, Council of Europe AI Convention, CETS 225, Swiss DSG, CSA Agentic Profile, AI governance consultant, AEM architect, Siegfried-Thor Bolz" -%}
   {%- set git_date = page.meta.git_revision_date_localized_raw_iso_date if page and page.meta and page.meta.git_revision_date_localized_raw_iso_date else "" -%}
   {%- set observed = page.meta.last_observed_at if page and page.meta and page.meta.last_observed_at else "" -%}
-  {%- set modified = observed or git_date -%}
-  {#- Home page: "Last updated" is the newest observation of any watched page, not the
-      commit date of index.md — a watch library is as current as its latest re-observation. -#}
+  {%- set modified = git_date or observed -%}
+  {#- Home page: two separate dates. "Last updated" is the last commit to the changelog,
+      because every content change is recorded there; "Last observation pass" is the newest
+      `last_observed_at` of any watched page. -#}
   {%- if page and page.is_homepage -%}
-    {%- set newest = namespace(value="") -%}
+    {%- set newest = namespace(value="", changelog="") -%}
     {%- for nav_item in nav -%}
       {%- for child in (nav_item.children if nav_item.children else [nav_item]) -%}
+        {%- if child.is_page and child.file and child.file.src_uri == "changelog.md" and child.meta and child.meta.git_revision_date_localized_raw_iso_date -%}
+          {%- set newest.changelog = child.meta.git_revision_date_localized_raw_iso_date -%}
+        {%- endif -%}
         {%- if child.is_page and child.meta and child.meta.last_observed_at -%}
           {%- set seen = (child.meta.last_observed_at | string)[:10] -%}
           {%- if seen > newest.value -%}{%- set newest.value = seen -%}{%- endif -%}
         {%- endif -%}
       {%- endfor -%}
     {%- endfor -%}
-    {%- if newest.value -%}{%- set modified = newest.value -%}{%- endif -%}
+    {%- if newest.changelog -%}{%- set modified = newest.changelog -%}{%- endif -%}
+    {%- if newest.value -%}{%- set observed = newest.value -%}{%- endif -%}
   {%- endif -%}
   {%- set prov_dates = (page.meta.provenance_chain | map(attribute="timestamp") | list | sort) if (page and page.meta and page.meta.provenance_chain) else [] -%}
-  {%- set published = prov_dates[0] if prov_dates else modified -%}
   {%- set raw_base = (config.repo_url | replace("https://github.com/", "https://raw.githubusercontent.com/")) ~ "/" ~ (config.edit_uri | replace("edit/", "")) if config.repo_url and config.edit_uri else "" -%}
   {%- set license_url = "https://creativecommons.org/licenses/by/4.0/" -%}
   {#- Attribution (global HTML document standard, section 8.5): creation date is the
@@ -54,6 +60,7 @@
       the copyright year follows it. -#}
   {%- set created = (page.meta.git_creation_date_localized_raw_iso_date if page and page.meta and page.meta.git_creation_date_localized_raw_iso_date else "") | string -%}
   {%- set created = created[:10] -%}
+  {%- set published = prov_dates[0] if prov_dates else (created or modified) -%}
   {%- set copyright_year = created[:4] if created else "2026" -%}
   {%- set copyright_notice = "© " ~ copyright_year ~ " Siegfried-Thor Bolz" -%}
   {%- set attribution_url = "https://siegfried-bolz.de/" -%}
@@ -147,6 +154,9 @@
 
   {%- if modified %}
   <meta name="page-updated" content="{{ modified }}">
+  {%- endif %}
+  {%- if observed %}
+  <meta name="last-observed" content="{{ (observed | string)[:10] }}">
   {%- endif %}
 
   {%- if page and page.is_homepage %}
@@ -276,7 +286,11 @@
     "abstract": {{ page_desc | tojson }},
     "keywords": {{ page_keywords | tojson }},
     "url": "{{ page.canonical_url }}",
-    "mainEntityOfPage": "{{ page.canonical_url }}",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "{{ page.canonical_url }}"{% if observed %},
+      "lastReviewed": "{{ (observed | string)[:10] }}"{% endif %}
+    },
     "inLanguage": "en",
     "isAccessibleForFree": true,
     "license": "{{ license_url }}",

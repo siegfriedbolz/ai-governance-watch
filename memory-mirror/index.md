@@ -6,7 +6,7 @@ keywords: "AI Risk Auditor, AI Governance, AI Compliance, CMS AI Audit, AI audit
 
 # AI Governance Watch
 
-<p class="sb-updated" hidden>Last updated: <span class="js-updated"></span></p>
+<p class="sb-updated" hidden>Last updated: <span class="js-updated"></span><span class="sb-observed" hidden> · Last observation pass: <span class="js-observed"></span></span></p>
 
 A continuously-watched, **PR-gated reference library** of the AI governance
 standards an external AI risk auditor has to keep current. Each standard has
