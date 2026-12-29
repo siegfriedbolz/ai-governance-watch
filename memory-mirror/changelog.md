@@ -16,6 +16,23 @@ Severity follows the project rubric: **`version_bump`** (new edition/revision),
 
 ---
 
+## 2026-12-29 — BSI: the AI audit architecture A5 is final (version 1.0)
+
+**`substantive`** for the NIST ITL page, as an addition without re-observation; no other page was touched
+
+- **[NIST ITL landscape](reference_nist_itl_landscape.md#audit-relevant-anchors)** — the BSI's
+  [AI Audit and Assurance Assessment Architecture (A5)](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/A5/A5_node.html)
+  is available in version 1.0 (documents dated 11 December 2026, [press release](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html)
+  of 23 December). It replaces the community draft v0.9 on the page. The [guide](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/A5/A5_Leitfaden.pdf?__blob=publicationFile&v=3),
+  the [audit methodology](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/A5/A5-Pruefmethodik.pdf?__blob=publicationFile&v=5),
+  the [base module](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/A5/A5_Horizontales-Trustworthiness-Basismodul.pdf?__blob=publicationFile&v=6)
+  and the [cloud module](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/A5/A5_Betriebsmodul-Cloud-Infrastruktur.pdf?__blob=publicationFile&v=6) are read in full.
+  The base module has 53 criteria (draft: 55), the cloud module two (draft: one); the period of a Type 2 report should cover at least six months (draft: three).
+  An A5 audit replaces neither an ISO/IEC 42001 certification nor a conformity assessment that the EU AI Act may require. Modules for LLM-based agents
+  and generative AI, among others, are in preparation and not yet published.
+
+---
+
 ## 2026-12-28 — DORA: EBA Guidelines on non-ICT services, register of information, NIS 2 and payment services; GDPR: AI training, smart glasses and Reg. (EU) 2025/2518; EU AI Act: Art. 77, dated mandates and Art. 5
 
 **`substantive`** corrections and additions to the [DORA](reference_dora.md#audit-relevant-anchors), [GDPR](reference_gdpr.md#guidance-and-case-law-edpb-and-cjeu) and [EU AI Act](reference_eu_ai_act.md#audit-relevant-anchors) pages,
